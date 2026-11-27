@@ -1507,3 +1507,249 @@ p code, td code, li code, span code {
   border: 1px solid var(--error-border);
   color: var(--error-color);
 }
+
+/* ==========================================================================
+   Comprehensive Mobile & Small-Screen Responsiveness (Zero Side-Scroll)
+   ========================================================================== */
+
+/* Universal guard against viewport horizontal overflow */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+.site-container {
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+/* Ensure code containers and pre blocks stay confined and scroll internally */
+pre, code {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+pre {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.code-container, .op-snippet, .deep-dive-card, .erd-container, .task-card {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Tablets and Mobile Laptops (<= 1024px) */
+@media (max-width: 1024px) {
+  .layout-wrapper {
+    flex-direction: column;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+  .sidebar {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    box-sizing: border-box;
+  }
+  .content-viewport {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px 20px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+}
+
+/* Mobile Phones (<= 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+    height: 60px;
+  }
+  .brand-title {
+    font-size: 16px;
+  }
+  .brand-sub {
+    display: none;
+  }
+  .brand-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .content-viewport {
+    padding: 18px 14px;
+  }
+
+  .hero-banner {
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+  }
+  .hero-heading {
+    font-size: 1.55rem;
+    line-height: 1.25;
+    word-break: break-word;
+  }
+  .hero-lead {
+    font-size: 0.9rem;
+  }
+
+  .educational-module {
+    margin-bottom: 32px;
+  }
+  .module-header h2 {
+    font-size: 1.3rem;
+    line-height: 1.3;
+    word-break: break-word;
+  }
+
+  .deep-dive-card {
+    padding: 16px 14px;
+    margin: 16px 0;
+  }
+  .deep-dive-card h3 {
+    font-size: 1.05rem;
+  }
+
+  /* ERD Layout on Mobile */
+  .erd-container {
+    padding: 14px 10px;
+    margin: 16px 0;
+  }
+  .erd-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .erd-table-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .erd-cols {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+  .erd-col-row {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .erd-col-type {
+    font-size: 0.72rem;
+  }
+  .erd-rel-item {
+    font-size: 0.82rem;
+    flex-wrap: wrap;
+  }
+
+  /* Grid containers */
+  .spec-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .datatype-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .operations-container {
+    gap: 14px;
+  }
+  .op-card {
+    padding: 16px 14px;
+  }
+  .op-card-header h3 {
+    font-size: 15px;
+  }
+
+  /* Practice Arena on Mobile */
+  .practice-arena {
+    margin-top: 32px;
+    padding-top: 20px;
+  }
+  .arena-header h2 {
+    font-size: 1.4rem;
+  }
+  .arena-desc {
+    font-size: 0.88rem;
+  }
+
+  /* Filter Chips Bar */
+  .filter-chips-row {
+    gap: 6px;
+    margin: 16px 0 20px 0;
+  }
+  .chip-btn {
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+
+  /* Task Cards on Mobile */
+  .task-card {
+    padding: 16px 14px;
+  }
+  .task-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .task-title {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .task-desc {
+    font-size: 0.88rem;
+    margin-bottom: 14px;
+  }
+  .sql-textarea {
+    font-size: 0.84rem;
+    padding: 10px 12px;
+    min-height: 80px;
+  }
+  .editor-actions {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn-run, .btn-reset {
+    font-size: 0.82rem;
+    padding: 7px 14px;
+  }
+  .task-feedback {
+    font-size: 0.84rem;
+    padding: 10px 12px;
+  }
+}
+
+/* Extra Small Screens (<= 480px) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 12px;
+  }
+  .theme-btn {
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+  .theme-label-text {
+    display: none;
+  }
+  .content-viewport {
+    padding: 14px 10px;
+  }
+  .task-card {
+    padding: 14px 10px;
+    border-radius: 10px;
+  }
+  .erd-container {
+    padding: 10px 6px;
+  }
+  .callout-box {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+}
