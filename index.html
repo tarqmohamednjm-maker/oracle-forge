@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OracleForge - Complete Oracle SQL Certification Masterclass</title>
   <!-- Oracle Red & Database Theme SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%23f97316'/><stop offset='100%' stop-color='%23dc2626'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><ellipse cx='50' cy='32' rx='30' ry='12' fill='%23ffffff' opacity='0.9'/><path d='M20,32 v20 c0,6.6 13.4,12 30,12 s30,-5.4 30,-12 v-20' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/><path d='M20,52 v18 c0,6.6 13.4,12 30,12 s30,-5.4 30,-12 v-18' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;defs&gt;&lt;linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'&gt;&lt;stop offset='0%' stop-color='%23f97316'/&gt;&lt;stop offset='100%' stop-color='%23dc2626'/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width='100' height='100' rx='22' fill='url(%23g)'/&gt;&lt;ellipse cx='50' cy='32' rx='30' ry='12' fill='%23ffffff' opacity='0.9'/&gt;&lt;path d='M20,32 v20 c0,6.6 13.4,12 30,12 s30,-5.4 30,-12 v-20' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/&gt;&lt;path d='M20,52 v18 c0,6.6 13.4,12 30,12 s30,-5.4 30,-12 v-18' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/&gt;&lt;/svg&gt;">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -38,10 +38,11 @@
 
       <div class="nav-center">
         <!-- Module Tabs -->
-        <button class="mod-tab-btn active" id="tab-btn-module1" onclick="switchModule('module1')">1. DDL & Admin</button>
-        <button class="mod-tab-btn" id="tab-btn-module2" onclick="switchModule('module2')">2. DML & SQL*Plus</button>
-        <button class="mod-tab-btn" id="tab-btn-module3" onclick="switchModule('module3')">3. Single-Row Functions</button>
-        <button class="mod-tab-btn" id="tab-btn-module4" onclick="switchModule('module4')">4. Group Functions & Aggregation</button>
+        <button class="mod-tab-btn active" id="tab-btn-module1" onclick="switchModule('module1')">1. DDL &amp; ERD Schema</button>
+        <button class="mod-tab-btn" id="tab-btn-module2" onclick="switchModule('module2')">2. Data Retrieval</button>
+        <button class="mod-tab-btn" id="tab-btn-module3" onclick="switchModule('module3')">3. Restricting &amp; Sorting</button>
+        <button class="mod-tab-btn" id="tab-btn-module4" onclick="switchModule('module4')">4. Single-Row Functions</button>
+        <button class="mod-tab-btn" id="tab-btn-module5" onclick="switchModule('module5')">5. Aggregation &amp; Grouping</button>
         <a href="#practice-section" class="top-nav-link practice-pill">🎯 Interactive Arena</a>
       </div>
 
@@ -64,7 +65,7 @@
           <div class="course-header">
             <span class="course-badge">Module 1</span>
             <h3>Data Definition Language</h3>
-            <p class="course-meta">User Administration & Schema Management</p>
+            <p class="course-meta">Admin, Naming Rules &amp; Pharmacy ERD</p>
           </div>
 
           <nav class="curriculum-nav">
@@ -73,22 +74,36 @@
               <a href="#admin-users" class="nav-anchor">
                 <span class="nav-step">01</span>
                 <div class="nav-info">
-                  <strong>User & Admin Management</strong>
-                  <small>CONNECT, HR unlock, CREATE USER, DBA, CASCADE</small>
+                  <strong>User &amp; Admin Lifecycle</strong>
+                  <small>CONNECT, HR unlock, CREATE USER, GRANT DBA, CASCADE</small>
                 </div>
               </a>
-              <a href="#create-table" class="nav-anchor">
+              <a href="#ddl-naming-syntax" class="nav-anchor">
                 <span class="nav-step">02</span>
                 <div class="nav-info">
-                  <strong>CREATE TABLE & Constraints</strong>
-                  <small>VARCHAR2, NUMBER, DATE, PK, FK, CHECK, UNIQUE, NOT NULL</small>
+                  <strong>Naming Rules &amp; CREATE TABLE</strong>
+                  <small>Identifiers, Data Types, DEFAULT SYSDATE</small>
+                </div>
+              </a>
+              <a href="#ddl-constraints" class="nav-anchor">
+                <span class="nav-step">03</span>
+                <div class="nav-info">
+                  <strong>Integrity Constraints</strong>
+                  <small>PK, FK, CHECK, UNIQUE, NOT NULL (Col vs Table)</small>
+                </div>
+              </a>
+              <a href="#ddl-pharmacy-erd" class="nav-anchor">
+                <span class="nav-step">04</span>
+                <div class="nav-info">
+                  <strong>Pharmacy ERD Case Study</strong>
+                  <small>Doctor, Patient, Drug, Pharmacy &amp; Prescriptions</small>
                 </div>
               </a>
               <a href="#alter-table" class="nav-anchor">
-                <span class="nav-step">03</span>
+                <span class="nav-step">05</span>
                 <div class="nav-info">
-                  <strong>ALTER TABLE Maintenance</strong>
-                  <small>ADD, MODIFY, RENAME COLUMN, DROP</small>
+                  <strong>ALTER &amp; DROP Operations</strong>
+                  <small>ADD, MODIFY, RENAME, DROP Constraints &amp; User</small>
                 </div>
               </a>
             </div>
@@ -99,39 +114,39 @@
         <div id="sidebar-module2" class="module-nav-container">
           <div class="course-header">
             <span class="course-badge" style="background: linear-gradient(135deg, #0284c7, #2563eb);">Module 2</span>
-            <h3>Data Manipulation Language</h3>
-            <p class="course-meta">Ingestion, Projection, Filtering & Substitution</p>
+            <h3>Data Retrieval</h3>
+            <p class="course-meta">SELECT, Aliases, Concatenation &amp; Literals</p>
           </div>
 
           <nav class="curriculum-nav">
             <div class="module-group">
               <div class="module-title">Curriculum Topics</div>
-              <a href="#dml-insert" class="nav-anchor">
-                <span class="nav-step">04</span>
-                <div class="nav-info">
-                  <strong>INSERT & Schema Inspection</strong>
-                  <small>INSERT INTO VALUES & DESC / DESCRIBE</small>
-                </div>
-              </a>
-              <a href="#dml-select" class="nav-anchor">
-                <span class="nav-step">05</span>
-                <div class="nav-info">
-                  <strong>SELECT Projections & Aliases</strong>
-                  <small>DISTINCT, Arithmetic, Case-Sensitive Aliases, || and q'[]'</small>
-                </div>
-              </a>
-              <a href="#dml-where-order" class="nav-anchor">
+              <a href="#retrieval-capabilities" class="nav-anchor">
                 <span class="nav-step">06</span>
                 <div class="nav-info">
-                  <strong>WHERE Filtering & ORDER BY</strong>
-                  <small>BETWEEN, IN, IS NULL, LIKE wildcards, AND/OR, Sorting</small>
+                  <strong>SQL Retrieval Capabilities</strong>
+                  <small>Projection, Selection, Joins &amp; Syntax Rules</small>
                 </div>
               </a>
-              <a href="#dml-sub-vars" class="nav-anchor">
+              <a href="#retrieval-aliases" class="nav-anchor">
                 <span class="nav-step">07</span>
                 <div class="nav-info">
-                  <strong>Substitution & Environment Variables</strong>
-                  <small>&amp;var, &amp;&amp;var, DEFINE, UNDEFINE</small>
+                  <strong>Arithmetic &amp; Column Aliases</strong>
+                  <small>Precedence, Null Arithmetic, Double Quotes &amp; AS</small>
+                </div>
+              </a>
+              <a href="#retrieval-concat-quote" class="nav-anchor">
+                <span class="nav-step">08</span>
+                <div class="nav-info">
+                  <strong>Concatenation &amp; Quote Operator</strong>
+                  <small>Pipe ||, Literal Strings, q'[delimiter]'</small>
+                </div>
+              </a>
+              <a href="#retrieval-distinct-desc" class="nav-anchor">
+                <span class="nav-step">09</span>
+                <div class="nav-info">
+                  <strong>DISTINCT &amp; Schema Inspection</strong>
+                  <small>Duplicate Suppression &amp; DESCRIBE Command</small>
                 </div>
               </a>
             </div>
@@ -141,83 +156,140 @@
         <!-- Module 3 Nav Items -->
         <div id="sidebar-module3" class="module-nav-container">
           <div class="course-header">
-            <span class="course-badge" style="background: linear-gradient(135deg, #10b981, #059669);">Module 3</span>
-            <h3>Single-Row Functions</h3>
-            <p class="course-meta">String, Numeric & Date Calculations</p>
+            <span class="course-badge" style="background: linear-gradient(135deg, #0d9488, #059669);">Module 3</span>
+            <h3>Restricting &amp; Sorting</h3>
+            <p class="course-meta">WHERE Filters, ORDER BY &amp; Substitution</p>
           </div>
 
           <nav class="curriculum-nav">
             <div class="module-group">
               <div class="module-title">Curriculum Topics</div>
-              <a href="#fn-char-case" class="nav-anchor">
-                <span class="nav-step">08</span>
-                <div class="nav-info">
-                  <strong>Case Conversion</strong>
-                  <small>LOWER, UPPER, INITCAP</small>
-                </div>
-              </a>
-              <a href="#fn-char-manip" class="nav-anchor">
-                <span class="nav-step">09</span>
-                <div class="nav-info">
-                  <strong>Character Manipulation</strong>
-                  <small>CONCAT, SUBSTR, LENGTH, INSTR, LPAD, RPAD, REPLACE, TRIM</small>
-                </div>
-              </a>
-              <a href="#fn-numeric" class="nav-anchor">
+              <a href="#restrict-operators" class="nav-anchor">
                 <span class="nav-step">10</span>
                 <div class="nav-info">
-                  <strong>Numeric Processing</strong>
-                  <small>ROUND, TRUNC, MOD</small>
+                  <strong>Comparison &amp; Range Filtering</strong>
+                  <small>WHERE, BETWEEN..AND, IN set testing</small>
                 </div>
               </a>
-              <a href="#fn-date" class="nav-anchor">
+              <a href="#restrict-pattern-null" class="nav-anchor">
                 <span class="nav-step">11</span>
                 <div class="nav-info">
-                  <strong>Date Processing</strong>
-                  <small>MONTHS_BETWEEN, ADD_MONTHS, NEXT_DAY, LAST_DAY, Date ROUND & TRUNC</small>
+                  <strong>Pattern Matching &amp; Nulls</strong>
+                  <small>LIKE %, _, ESCAPE identifier, IS NULL</small>
+                </div>
+              </a>
+              <a href="#restrict-logical-precedence" class="nav-anchor">
+                <span class="nav-step">12</span>
+                <div class="nav-info">
+                  <strong>Logical Operators &amp; Precedence</strong>
+                  <small>AND, OR, NOT, Parentheses hierarchy rules</small>
+                </div>
+              </a>
+              <a href="#sorting-order-by" class="nav-anchor">
+                <span class="nav-step">13</span>
+                <div class="nav-info">
+                  <strong>ORDER BY Clause Mastery</strong>
+                  <small>ASC/DESC, Aliases, Column Positions, Multi-column</small>
+                </div>
+              </a>
+              <a href="#substitution-vars" class="nav-anchor">
+                <span class="nav-step">14</span>
+                <div class="nav-info">
+                  <strong>Substitution Variables</strong>
+                  <small>&amp;var, &amp;&amp;var, DEFINE, UNDEFINE, SET VERIFY</small>
                 </div>
               </a>
             </div>
           </nav>
         </div>
 
-        <!-- Module 4 Nav Items (NEW) -->
+        <!-- Module 4 Nav Items -->
         <div id="sidebar-module4" class="module-nav-container">
           <div class="course-header">
-            <span class="course-badge" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9);">Module 4</span>
-            <h3>Group & Aggregate Functions</h3>
-            <p class="course-meta">Statistical Aggregation, GROUP BY & HAVING</p>
+            <span class="course-badge" style="background: linear-gradient(135deg, #10b981, #059669);">Module 4</span>
+            <h3>Single-Row Functions</h3>
+            <p class="course-meta">Strings, Numbers, Dates &amp; DUAL</p>
+          </div>
+
+          <nav class="curriculum-nav">
+            <div class="module-group">
+              <div class="module-title">Curriculum Topics</div>
+              <a href="#fn-char-case" class="nav-anchor">
+                <span class="nav-step">15</span>
+                <div class="nav-info">
+                  <strong>Case Conversion</strong>
+                  <small>LOWER, UPPER, INITCAP</small>
+                </div>
+              </a>
+              <a href="#fn-char-manip" class="nav-anchor">
+                <span class="nav-step">16</span>
+                <div class="nav-info">
+                  <strong>Character Manipulation</strong>
+                  <small>CONCAT, SUBSTR, LENGTH, INSTR, LPAD, RPAD, REPLACE, TRIM</small>
+                </div>
+              </a>
+              <a href="#fn-numeric" class="nav-anchor">
+                <span class="nav-step">17</span>
+                <div class="nav-info">
+                  <strong>Numeric Processing &amp; DUAL</strong>
+                  <small>ROUND, TRUNC, MOD, DUAL dummy table</small>
+                </div>
+              </a>
+              <a href="#fn-date-sysdate" class="nav-anchor">
+                <span class="nav-step">18</span>
+                <div class="nav-info">
+                  <strong>Dates, RR vs YY &amp; SYSDATE</strong>
+                  <small>7-byte date, Centurial logic, Date math</small>
+                </div>
+              </a>
+              <a href="#fn-date-funcs" class="nav-anchor">
+                <span class="nav-step">19</span>
+                <div class="nav-info">
+                  <strong>Date Functions &amp; Rounding</strong>
+                  <small>MONTHS_BETWEEN, ADD_MONTHS, NEXT_DAY, LAST_DAY, ROUND/TRUNC</small>
+                </div>
+              </a>
+            </div>
+          </nav>
+        </div>
+
+        <!-- Module 5 Nav Items -->
+        <div id="sidebar-module5" class="module-nav-container">
+          <div class="course-header">
+            <span class="course-badge" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9);">Module 5</span>
+            <h3>Reporting Aggregated Data</h3>
+            <p class="course-meta">Group Functions, GROUP BY &amp; HAVING</p>
           </div>
 
           <nav class="curriculum-nav">
             <div class="module-group">
               <div class="module-title">Curriculum Topics</div>
               <a href="#grp-fundamentals" class="nav-anchor">
-                <span class="nav-step">12</span>
+                <span class="nav-step">20</span>
                 <div class="nav-info">
                   <strong>Aggregate Fundamentals</strong>
-                  <small>AVG, SUM, MIN, MAX, Data Type Compatibility & NULL Treatment</small>
+                  <small>AVG, SUM, MIN, MAX, Data Compatibility &amp; Nulls</small>
                 </div>
               </a>
               <a href="#grp-counting-nulls" class="nav-anchor">
-                <span class="nav-step">13</span>
+                <span class="nav-step">21</span>
                 <div class="nav-info">
-                  <strong>Row Counting & NVL Substitution</strong>
+                  <strong>Row Counting &amp; NVL Substitution</strong>
                   <small>COUNT(*), COUNT(col), COUNT(DISTINCT col), NVL inclusion</small>
                 </div>
               </a>
               <a href="#grp-groupby" class="nav-anchor">
-                <span class="nav-step">14</span>
+                <span class="nav-step">22</span>
                 <div class="nav-info">
-                  <strong>GROUP BY Rules & Multi-Level Partitioning</strong>
-                  <small>Non-aggregate projection mandate, Multi-column groups, Ordering</small>
+                  <strong>GROUP BY Partitioning Rules</strong>
+                  <small>Projection mandate, Multi-column groups, Ordering</small>
                 </div>
               </a>
               <a href="#grp-having-nesting" class="nav-anchor">
-                <span class="nav-step">15</span>
+                <span class="nav-step">23</span>
                 <div class="nav-info">
-                  <strong>HAVING Restriction & Nesting Aggregates</strong>
-                  <small>WHERE vs HAVING lifecycle, Nested Aggregates: MAX(AVG(salary))</small>
+                  <strong>HAVING Clause &amp; Nesting Aggregates</strong>
+                  <small>WHERE vs HAVING lifecycle, Nested Aggregates: MAX(AVG)</small>
                 </div>
               </a>
             </div>
@@ -230,8 +302,8 @@
           <a href="#practice-section" class="nav-anchor lab-anchor">
             <span class="nav-step">⚡</span>
             <div class="nav-info">
-              <strong>Practice Arena & Exam</strong>
-              <small>48 Comprehensive Challenges</small>
+              <strong>Practice Arena &amp; Exam</strong>
+              <small>50 Comprehensive Challenges (15% Exam)</small>
             </div>
           </a>
         </div>
@@ -245,21 +317,21 @@
           <div class="progress-track">
             <div id="progress-fill" class="progress-meter"></div>
           </div>
-          <div class="progress-footer" id="progress-count">0 of 48 challenges completed</div>
+          <div class="progress-footer" id="progress-count">0 of 50 challenges completed</div>
         </div>
       </aside>
 
       <!-- Main Educational Content Area -->
       <main class="content-viewport">
         <!-- ========================================== -->
-        <!-- MODULE 1: DDL & USER ADMINISTRATION         -->
+        <!-- MODULE 1: DDL, ADMIN & PHARMACY ERD SCHEMA -->
         <!-- ========================================== -->
         <div id="module-view-1" class="module-view active">
           <section class="hero-banner">
             <div class="hero-badge">Oracle Certified Database Administrator Track</div>
-            <h1 class="hero-heading">Data Definition Language (DDL) & User Administration</h1>
+            <h1 class="hero-heading">Data Definition Language (DDL) &amp; Schema Engineering</h1>
             <p class="hero-lead">
-              Data Definition Language statements define, modify, and govern the database structure. Unlike DML, DDL statements issue an implicit <code>COMMIT</code> before and after execution, permanently etching structural alterations into the Oracle Data Dictionary.
+              Data Definition Language statements define, alter, and manage database structural containers. DDL commands execute with an implicit <code>COMMIT</code> before and after runtime, permanently updating the Oracle Data Dictionary. Master user security, standard naming rules, declarative constraint architecture, and complete multi-table schema implementation with the Pharmacy Enterprise ERD.
             </p>
           </section>
 
@@ -267,27 +339,27 @@
           <article id="admin-users" class="educational-module">
             <header class="module-header">
               <span class="pill-badge">Topic 01</span>
-              <h2>Administrative Connection & User Account Lifecycle</h2>
+              <h2>Administrative Connection &amp; User Account Lifecycle</h2>
               <p class="module-summary">
-                Every Oracle database session operates within a schema. Learn how administrators authenticate, unlock default schemas, provision new database accounts with role-based security, and deprovision obsolete schemas.
+                Every Oracle SQL session is tied to a schema user. Learn how database administrators establish privileged sessions, unlock built-in demonstration accounts, provision secure organizational users with the DBA role, and cleanly purge schemas with referential cascading.
               </p>
             </header>
 
             <div class="deep-dive-card">
               <h3>1. Administrative Authentication: <code>CONNECT</code></h3>
               <p>
-                To perform administrative tasks, you open a session under an authorized user account such as <code>SYSTEM</code>. In Oracle client environments (SQL*Plus, SQL Developer, or SQLcl), the <code>CONNECT</code> command establishes a new database connection.
+                In SQL*Plus, SQL Developer, and Oracle command-line tools, the <code>CONNECT</code> command opens a database session for an administrative principal such as <code>SYSTEM</code>.
               </p>
               <div class="code-container">
                 <div class="code-header"><span>Oracle Connection Command</span></div>
-                <pre><code><span class="kw">CONNECT</span> system/your_password;</code></pre>
+                <pre><code><span class="kw">CONNECT</span> system/your_installed_password;</code></pre>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>2. Unlocking and Password Reset: <code>ALTER USER ... ACCOUNT UNLOCK</code></h3>
+              <h3>2. Unlocking and Resetting Demo Schemas</h3>
               <p>
-                By default, Oracle locks sample schemas like <code>HR</code> upon installation to protect against unauthorized access. An administrator activates the schema by setting a new password and unlocking the account simultaneously.
+                By default, Oracle locks sample schemas (such as <code>HR</code>) upon instance installation. An administrator activates the schema by resetting the password and unlocking the account in a single atomic statement:
               </p>
               <div class="code-container">
                 <div class="code-header"><span>SQL Statement</span></div>
@@ -296,83 +368,438 @@
             </div>
 
             <div class="deep-dive-card">
-              <h3>3. User Provisioning & Administrative Authorization: <code>CREATE USER</code> & <code>GRANT DBA</code></h3>
+              <h3>3. User Provisioning &amp; Role Authorization</h3>
               <p>
-                Creating a database user registers the user credentials in the data dictionary. Newly created users possess zero privileges by default; to bestow full administrative authority, grant them the predefined <code>DBA</code> role.
+                To create a dedicated project environment, provision a user account with <code>CREATE USER</code> and assign system privileges using <code>GRANT DBA TO</code>:
               </p>
               <div class="code-container">
                 <div class="code-header"><span>User Provisioning Script</span></div>
-                <pre><code><span class="cm">-- Step 1: Register the new user account</span>
-<span class="kw">CREATE USER</span> john <span class="kw">IDENTIFIED BY</span> pass123;
-
-<span class="cm">-- Step 2: Grant full Database Administrator privileges</span>
-<span class="kw">GRANT</span> dba <span class="kw">TO</span> john;</code></pre>
+                <pre><code><span class="kw">CREATE USER</span> Pharmacy <span class="kw">IDENTIFIED BY</span> pharmacy;
+<span class="kw">GRANT DBA TO</span> Pharmacy;</code></pre>
               </div>
             </div>
 
             <div class="deep-dive-card">
               <h3>4. Schema Deprovisioning: <code>DROP USER ... CASCADE</code></h3>
               <p>
-                If a user account owns schema objects (tables, indexes, views), a standard <code>DROP USER john;</code> will fail with an error. Appending <code>CASCADE</code> instructs Oracle to recursively drop all owned objects before deleting the user entry.
+                If an existing user already owns database objects (tables, views, indexes, triggers), a standard <code>DROP USER</code> fails with <code>ORA-01922</code>. You must specify the <code>CASCADE</code> clause to drop the user along with all schema objects:
               </p>
               <div class="code-container">
-                <div class="code-header"><span>Drop Command</span></div>
-                <pre><code><span class="kw">DROP USER</span> john <span class="kw">CASCADE</span>;</code></pre>
+                <div class="code-header"><span>Deprovisioning Syntax</span></div>
+                <pre><code><span class="kw">CONNECT</span> system/your_password;
+<span class="kw">DROP USER</span> Pharmacy <span class="kw">CASCADE</span>;</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 02: CREATE TABLE & Constraints -->
-          <article id="create-table" class="educational-module">
+          <!-- Topic 02: DDL Naming Rules & CREATE TABLE -->
+          <article id="ddl-naming-syntax" class="educational-module">
             <header class="module-header">
               <span class="pill-badge">Topic 02</span>
-              <h2>CREATE TABLE: Data Types & Relational Integrity Constraints</h2>
+              <h2>Oracle Database Naming Rules &amp; The <code>CREATE TABLE</code> Statement</h2>
               <p class="module-summary">
-                Tables are the fundamental relational storage structure in Oracle. Proper schema design requires selecting the appropriate data types and declaring integrity constraints to prevent invalid data from corrupting the database.
+                Every table and column created in Oracle must strictly comply with Oracle identifier rules and standard data typing guidelines.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>Core Oracle Data Types</h3>
-              <div class="datatype-grid">
-                <div class="datatype-box">
-                  <h4><code>VARCHAR2(max_length)</code></h4>
-                  <p>Variable-length character strings up to 4,000 bytes. Only allocates storage for actual characters stored.</p>
+              <h3>Oracle Identifier Naming Rules</h3>
+              <div class="spec-grid">
+                <div class="spec-card">
+                  <h4>🔤 Starting Character</h4>
+                  <p>Must begin with a letter (A-Z, a-z). Cannot begin with numbers or punctuation.</p>
                 </div>
-                <div class="datatype-box">
-                  <h4><code>NUMBER(precision, scale)</code></h4>
-                  <p>Precision represents total count of significant digits; scale represents digits to the right of the decimal point. E.g., <code>NUMBER(8, 2)</code>.</p>
+                <div class="spec-card">
+                  <h4>📏 Character Length</h4>
+                  <p>Must be between 1 and 30 characters long (Oracle Database 11g standard).</p>
                 </div>
-                <div class="datatype-box">
-                  <h4><code>DATE</code></h4>
-                  <p>Internal 7-byte chronological type storing century, year, month, day, hour, minute, and second.</p>
+                <div class="spec-card">
+                  <h4>🔣 Allowed Characters</h4>
+                  <p>Must contain only alphanumeric characters and special symbols: <code>A–Z</code>, <code>a–z</code>, <code>0–9</code>, <code>_</code> (underscore), <code>$</code> (dollar), and <code>#</code> (hash).</p>
+                </div>
+                <div class="spec-card">
+                  <h4>🛡️ Namespace &amp; Keywords</h4>
+                  <p>Must not duplicate the name of another object owned by the same user, and must not be an Oracle reserved word (like <code>SELECT</code>, <code>TABLE</code>, <code>WHERE</code>).</p>
                 </div>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>Declaring Integrity Constraints</h3>
+              <h3>The <code>CREATE TABLE</code> Syntax &amp; <code>DEFAULT</code> Expression</h3>
+              <p>
+                The <code>CREATE TABLE</code> statement creates a new relational table. Columns can define a <code>DEFAULT</code> clause that automatically populates omitted values during <code>INSERT</code> operations (e.g., <code>DEFAULT SYSDATE</code> or <code>DEFAULT 0</code>):
+              </p>
               <div class="code-container">
-                <div class="code-header"><span>Complete Schema Definition Blueprint</span></div>
-                <pre><code><span class="kw">CREATE TABLE</span> employees (
-    emp_id     <span class="kw">NUMBER</span>(6)     <span class="kw">CONSTRAINT</span> pk_emp <span class="kw">PRIMARY KEY</span>,
-    emp_name   <span class="kw">VARCHAR2</span>(50)  <span class="kw">NOT NULL</span>,
-    hire_date  <span class="kw">DATE</span>,
-    salary     <span class="kw">NUMBER</span>(8, 2)  <span class="kw">CONSTRAINT</span> chk_sal <span class="kw">CHECK</span> (salary > 0),
-    dept_id    <span class="kw">NUMBER</span>(4),
-    <span class="kw">CONSTRAINT</span> fk_dept <span class="kw">FOREIGN KEY</span> (dept_id) <span class="kw">REFERENCES</span> departments(dept_id)
+                <div class="code-header"><span>Table Definition Syntax Blueprint</span></div>
+                <pre><code><span class="kw">CREATE TABLE</span> [schema.]table (
+    column_name datatype [DEFAULT expr] [column_constraint],
+    ...
+    [table_constraint]
+);
+
+<span class="cm">-- Example from Course Slides:</span>
+<span class="kw">CREATE TABLE</span> dept (
+    deptno      <span class="kw">NUMBER</span>(2),
+    dname       <span class="kw">VARCHAR2</span>(14),
+    loc         <span class="kw">VARCHAR2</span>(13),
+    create_date <span class="kw">DATE DEFAULT SYSDATE</span>
 );</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 03: ALTER TABLE -->
-          <article id="alter-table" class="educational-module">
+          <!-- Topic 03: Constraints -->
+          <article id="ddl-constraints" class="educational-module">
             <header class="module-header">
               <span class="pill-badge">Topic 03</span>
-              <h2>ALTER TABLE: Evolutionary Schema Maintenance</h2>
+              <h2>Relational Integrity Constraints: Column-Level vs. Table-Level</h2>
               <p class="module-summary">
-                Modify existing table structures without data loss. Perform additions, modifications, column renames, and removals.
+                Constraints enforce declarative business rules at the table level and prevent accidental deletion of tables when dependent child rows exist.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>The 5 Core Oracle Constraint Types</h3>
+              <div class="spec-grid">
+                <div class="spec-card">
+                  <h4>🔑 PRIMARY KEY</h4>
+                  <p>Uniquely identifies each record. Rejects duplicate values and implicitly forbids <code>NULL</code>s. Creates a unique index.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>🔗 FOREIGN KEY</h4>
+                  <p>Enforces referential integrity with a parent table's Primary Key or Unique key. Disallows orphan references.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>✨ UNIQUE</h4>
+                  <p>Guarantees all values in a column or column group are unique. Permits multiple <code>NULL</code> values in Oracle.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>🚫 NOT NULL</h4>
+                  <p>Ensures that a column cannot store <code>NULL</code>. Must be defined at the <strong>column level</strong>.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>⚖️ CHECK</h4>
+                  <p>Explicit condition that every row must satisfy (e.g., <code>salary &gt; 0</code> or <code>age BETWEEN 0 AND 120</code>).</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Column-Level vs. Table-Level Constraint Syntax</h3>
+              <p>
+                Constraints can be defined inline beside the column definition (column-level) or at the end of the table specification (table-level). Composite keys (keys spanning 2+ columns) <strong>must</strong> be declared at the table level.
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Column vs Table Level Comparison</span></div>
+                <pre><code><span class="cm">-- 1. Column-Level Definition:</span>
+<span class="kw">CREATE TABLE</span> employees (
+    employee_id   <span class="kw">NUMBER</span>(6) <span class="kw">CONSTRAINT</span> emp_emp_id_pk <span class="kw">PRIMARY KEY</span>,
+    first_name    <span class="kw">VARCHAR2</span>(20),
+    job_id        <span class="kw">VARCHAR2</span>(10) <span class="kw">NOT NULL</span>
+);
+
+<span class="cm">-- 2. Table-Level Definition (Required for Composite Keys):</span>
+<span class="kw">CREATE TABLE</span> employees (
+    employee_id   <span class="kw">NUMBER</span>(6),
+    first_name    <span class="kw">VARCHAR2</span>(20),
+    job_id        <span class="kw">VARCHAR2</span>(10) <span class="kw">NOT NULL</span>,
+    department_id <span class="kw">NUMBER</span>(4),
+    <span class="kw">CONSTRAINT</span> emp_emp_id_pk <span class="kw">PRIMARY KEY</span> (employee_id),
+    <span class="kw">CONSTRAINT</span> emp_dept_fk <span class="kw">FOREIGN KEY</span> (department_id) <span class="kw">REFERENCES</span> departments(department_id)
+);</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 04: Pharmacy ERD Schema Implementation -->
+          <article id="ddl-pharmacy-erd" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 04</span>
+              <h2>Real-World Case Study: Complete Pharmacy Enterprise ERD</h2>
+              <p class="module-summary">
+                Study and implement the complete multi-table relational schema from Eng. Hassan Elfeky's DDL engineering module, featuring composite primary keys and multi-parent foreign key relationships.
+              </p>
+            </header>
+
+            <!-- Interactive ERD Visual Diagram -->
+            <div class="erd-container">
+              <h3 style="display:flex; align-items:center; gap:8px;">
+                <span>🏥 Pharmacy System Relational Schema Architecture</span>
+              </h3>
+              <div class="erd-grid">
+                <!-- Doctor Table -->
+                <div class="erd-table-card">
+                  <div class="erd-table-header">
+                    <span>Doctor</span>
+                    <span class="erd-badge">Parent</span>
+                  </div>
+                  <div class="erd-cols">
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑 dssn [PK]</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>name</span>
+                      <span class="erd-col-type">VARCHAR2(100) NOT NULL</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>specialty</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>exp_years</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Patient Table -->
+                <div class="erd-table-card">
+                  <div class="erd-table-header">
+                    <span>Patient</span>
+                    <span class="erd-badge">Child / Parent</span>
+                  </div>
+                  <div class="erd-cols">
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑 ssn [PK]</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>name</span>
+                      <span class="erd-col-type">VARCHAR2(100) NOT NULL</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>age</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>address</span>
+                      <span class="erd-col-type">VARCHAR2(200)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span class="erd-col-fk">🔗 dssn [FK -> Doctor]</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Pharm_Company Table -->
+                <div class="erd-table-card">
+                  <div class="erd-table-header">
+                    <span>Pharm_Company</span>
+                    <span class="erd-badge">Parent</span>
+                  </div>
+                  <div class="erd-cols">
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑 cname [PK]</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>phone</span>
+                      <span class="erd-col-type">VARCHAR2(20)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Pharmacy Table -->
+                <div class="erd-table-card">
+                  <div class="erd-table-header">
+                    <span>Pharmacy</span>
+                    <span class="erd-badge">Parent</span>
+                  </div>
+                  <div class="erd-cols">
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑 pname [PK]</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>phone</span>
+                      <span class="erd-col-type">VARCHAR2(20)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>address</span>
+                      <span class="erd-col-type">VARCHAR2(200)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Drug Table (Composite PK) -->
+                <div class="erd-table-card">
+                  <div class="erd-table-header">
+                    <span>Drug</span>
+                    <span class="erd-badge" style="background:rgba(234,179,8,0.25); color:#eab308;">Composite PK</span>
+                  </div>
+                  <div class="erd-cols">
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑 trade_name [PK1]</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑🔗 cname [PK2, FK -> Pharm_Company]</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>formula</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Prescription Table (Junction / Multi-FK) -->
+                <div class="erd-table-card" style="grid-column: 1 / -1;">
+                  <div class="erd-table-header">
+                    <span>Prescription</span>
+                    <span class="erd-badge" style="background:rgba(14,165,233,0.25); color:#38bdf8;">Multi-FK Junction</span>
+                  </div>
+                  <div class="erd-cols">
+                    <div class="erd-col-row">
+                      <span class="erd-col-pk">🔑 pre_id [PK]</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>pre_date</span>
+                      <span class="erd-col-type">DATE</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span>quantity</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span class="erd-col-fk">🔗 patient_ssn [FK -> Patient(ssn)]</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span class="erd-col-fk">🔗 doctor_dssn [FK -> Doctor(dssn)]</span>
+                      <span class="erd-col-type">NUMBER</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span class="erd-col-fk">🔗 pharmacy_name [FK -> Pharmacy(pname)]</span>
+                      <span class="erd-col-type">VARCHAR2(100)</span>
+                    </div>
+                    <div class="erd-col-row">
+                      <span class="erd-col-fk">🔗 (drug_trade_name, drug_cname) [Composite FK -> Drug(trade_name, cname)]</span>
+                      <span class="erd-col-type">VARCHAR2(100), VARCHAR2(100)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="erd-relations">
+                <div class="erd-rel-title">📌 Structural Foreign Key Relationships:</div>
+                <ul class="erd-rel-list">
+                  <li class="erd-rel-item"><span class="erd-rel-arrow">➜</span> <code>Patient(dssn)</code> references <code>Doctor(dssn)</code></li>
+                  <li class="erd-rel-item"><span class="erd-rel-arrow">➜</span> <code>Drug(cname)</code> references <code>Pharm_Company(cname)</code></li>
+                  <li class="erd-rel-item"><span class="erd-rel-arrow">➜</span> <code>Prescription(patient_ssn)</code> references <code>Patient(ssn)</code></li>
+                  <li class="erd-rel-item"><span class="erd-rel-arrow">➜</span> <code>Prescription(doctor_dssn)</code> references <code>Doctor(dssn)</code></li>
+                  <li class="erd-rel-item"><span class="erd-rel-arrow">➜</span> <code>Prescription(pharmacy_name)</code> references <code>Pharmacy(pname)</code></li>
+                  <li class="erd-rel-item"><span class="erd-rel-arrow">➜</span> <code>Prescription(drug_trade_name, drug_cname)</code> references composite key <code>Drug(trade_name, cname)</code></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>DDL Implementation Code: Pharmacy ERD</h3>
+              <div class="code-container">
+                <div class="code-header"><span>Complete Schema Creation Script</span></div>
+                <pre><code><span class="cm">-- 1. Doctor Table</span>
+<span class="kw">CREATE TABLE</span> Doctor (
+    dssn        <span class="kw">NUMBER PRIMARY KEY</span>,
+    name        <span class="kw">VARCHAR2</span>(100) <span class="kw">NOT NULL</span>,
+    specialty   <span class="kw">VARCHAR2</span>(100),
+    exp_years   <span class="kw">NUMBER</span>
+);
+
+<span class="cm">-- 2. Patient Table</span>
+<span class="kw">CREATE TABLE</span> Patient (
+    ssn         <span class="kw">NUMBER PRIMARY KEY</span>,
+    name        <span class="kw">VARCHAR2</span>(100) <span class="kw">NOT NULL</span>,
+    age         <span class="kw">NUMBER</span>,
+    address     <span class="kw">VARCHAR2</span>(200),
+    dssn        <span class="kw">NUMBER</span>,
+    <span class="kw">CONSTRAINT</span> fk_doctor_patient <span class="kw">FOREIGN KEY</span> (dssn) <span class="kw">REFERENCES</span> Doctor(dssn)
+);
+
+<span class="cm">-- 3. Pharmacy Table</span>
+<span class="kw">CREATE TABLE</span> Pharmacy (
+    pname       <span class="kw">VARCHAR2</span>(100) <span class="kw">PRIMARY KEY</span>,
+    phone       <span class="kw">VARCHAR2</span>(20),
+    address     <span class="kw">VARCHAR2</span>(200)
+);
+
+<span class="cm">-- 4. Pharm_Company Table</span>
+<span class="kw">CREATE TABLE</span> Pharm_Company (
+    cname       <span class="kw">VARCHAR2</span>(100) <span class="kw">PRIMARY KEY</span>,
+    phone       <span class="kw">VARCHAR2</span>(20)
+);
+
+<span class="cm">-- 5. Drug Table (Composite Primary Key &amp; Foreign Key)</span>
+<span class="kw">CREATE TABLE</span> Drug (
+    trade_name  <span class="kw">VARCHAR2</span>(100),
+    formula     <span class="kw">VARCHAR2</span>(100),
+    cname       <span class="kw">VARCHAR2</span>(100),
+    <span class="kw">PRIMARY KEY</span> (trade_name, cname),
+    <span class="kw">CONSTRAINT</span> fk_drug_company <span class="kw">FOREIGN KEY</span> (cname) <span class="kw">REFERENCES</span> Pharm_Company(cname)
+);
+
+<span class="cm">-- 6. Prescription Table (Referencing Multiple Tables &amp; Composite FK)</span>
+<span class="kw">CREATE TABLE</span> Prescription (
+    pre_id          <span class="kw">NUMBER PRIMARY KEY</span>,
+    pre_date        <span class="kw">DATE</span>,
+    quantity        <span class="kw">NUMBER</span>,
+    patient_ssn     <span class="kw">NUMBER</span>,
+    doctor_dssn     <span class="kw">NUMBER</span>,
+    pharmacy_name   <span class="kw">VARCHAR2</span>(100),
+    drug_trade_name <span class="kw">VARCHAR2</span>(100),
+    drug_cname      <span class="kw">VARCHAR2</span>(100),
+    <span class="kw">CONSTRAINT</span> fk_presc_patient  <span class="kw">FOREIGN KEY</span> (patient_ssn) <span class="kw">REFERENCES</span> Patient(ssn),
+    <span class="kw">CONSTRAINT</span> fk_presc_doctor   <span class="kw">FOREIGN KEY</span> (doctor_dssn) <span class="kw">REFERENCES</span> Doctor(dssn),
+    <span class="kw">CONSTRAINT</span> fk_presc_pharmacy <span class="kw">FOREIGN KEY</span> (pharmacy_name) <span class="kw">REFERENCES</span> Pharmacy(pname),
+    <span class="kw">CONSTRAINT</span> fk_presc_drug     <span class="kw">FOREIGN KEY</span> (drug_trade_name, drug_cname) <span class="kw">REFERENCES</span> Drug(trade_name, cname)
+);</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Real-World Sample Data Ingestion Script</h3>
+              <p>Populating test records adhering to relational order and date masking with <code>TO_DATE</code>:</p>
+              <div class="code-container">
+                <div class="code-header"><span>Sample Ingestion DML</span></div>
+                <pre><code><span class="kw">INSERT INTO</span> Doctor <span class="kw">VALUES</span> (1001, 'Dr. Ahmed Ali', 'Cardiology', 25);
+<span class="kw">INSERT INTO</span> Doctor <span class="kw">VALUES</span> (1002, 'Dr. Mohamed Hassan', 'Dermatology', 8);
+
+<span class="kw">INSERT INTO</span> Pharm_Company <span class="kw">VALUES</span> ('Pharco (1)', '0226374122');
+<span class="kw">INSERT INTO</span> Pharm_Company <span class="kw">VALUES</span> ('Eva Pharma (2)', '0227707870');
+
+<span class="kw">INSERT INTO</span> Drug <span class="kw">VALUES</span> ('Panadol 500mg', 'Paracetamol 500mg', 'Pharco (1)');
+<span class="kw">INSERT INTO</span> Drug <span class="kw">VALUES</span> ('Augmentin 500mg', 'Omeprazole 20mg', 'Eva Pharma (2)');
+
+<span class="kw">INSERT INTO</span> Pharmacy <span class="kw">VALUES</span> ('El-Salam Pharmacy - Branch 1', '01186125617', 'Cairo, Egypt');
+<span class="kw">INSERT INTO</span> Pharmacy <span class="kw">VALUES</span> ('El-Salam Pharmacy - Branch 2', '01238538251', 'Alexandria, Egypt');
+
+<span class="kw">INSERT INTO</span> Patient <span class="kw">VALUES</span> (2001, 'Mohamed Ali', 27, 'Cairo, Egypt', 1001);
+<span class="kw">INSERT INTO</span> Patient <span class="kw">VALUES</span> (2002, 'Fatma Hassan', 25, 'Alexandria, Egypt', 1002);
+
+<span class="kw">INSERT INTO</span> Prescription <span class="kw">VALUES</span> (
+    3001,
+    <span class="kw">TO_DATE</span>('2025-09-21', 'YYYY-MM-DD'),
+    4,
+    2001,
+    1001,
+    'El-Salam Pharmacy - Branch 1',
+    'Panadol 500mg',
+    'Pharco (1)'
+);</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 05: ALTER TABLE & DROP -->
+          <article id="alter-table" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 05</span>
+              <h2>ALTER TABLE &amp; DROP Operations</h2>
+              <p class="module-summary">
+                Maintain database structural objects over time without losing data. Perform additions, column modifications, renames, constraint management, and cascading object removal.
               </p>
             </header>
 
@@ -380,24 +807,26 @@
               <div class="op-card">
                 <div class="op-card-header">
                   <span class="op-index">Op 01</span>
-                  <h3>ADD</h3>
+                  <h3>ADD Column or Constraint</h3>
                 </div>
-                <p>Appends new columns or defines new table-level constraints.</p>
+                <p>Appends new columns or integrity constraints to an existing table.</p>
                 <div class="op-snippet">
-                  <label>Add Column Syntax:</label>
-                  <pre><code><span class="kw">ALTER TABLE</span> employees <span class="kw">ADD</span> (phone_number <span class="kw">VARCHAR2</span>(20));</code></pre>
+                  <label>SQL Syntax Examples:</label>
+                  <pre><code><span class="kw">ALTER TABLE</span> Doctor <span class="kw">ADD</span> (email <span class="kw">VARCHAR2</span>(100));
+<span class="kw">ALTER TABLE</span> Patient <span class="kw">ADD CONSTRAINT</span> chk_age <span class="kw">CHECK</span> (age &gt;= 0 <span class="kw">AND</span> age &lt;= 120);
+<span class="kw">ALTER TABLE</span> Doctor <span class="kw">ADD CONSTRAINT</span> uq_doctor_name <span class="kw">UNIQUE</span> (name);</code></pre>
                 </div>
               </div>
 
               <div class="op-card">
                 <div class="op-card-header">
                   <span class="op-index">Op 02</span>
-                  <h3>MODIFY</h3>
+                  <h3>MODIFY Column</h3>
                 </div>
-                <p>Alters a column's data type, precision, scale, or nullability.</p>
+                <p>Alters a column's data type, precision, scale, or default value.</p>
                 <div class="op-snippet">
-                  <label>Modify Column Syntax:</label>
-                  <pre><code><span class="kw">ALTER TABLE</span> employees <span class="kw">MODIFY</span> (emp_name <span class="kw">VARCHAR2</span>(100));</code></pre>
+                  <label>SQL Syntax Example:</label>
+                  <pre><code><span class="kw">ALTER TABLE</span> Patient <span class="kw">MODIFY</span> (address <span class="kw">VARCHAR2</span>(300));</code></pre>
                 </div>
               </div>
 
@@ -406,22 +835,25 @@
                   <span class="op-index">Op 03</span>
                   <h3>RENAME COLUMN</h3>
                 </div>
-                <p>Changes a column identifier while preserving all data, indexes, and constraints.</p>
+                <p>Changes a column identifier without breaking indexes or stored data.</p>
                 <div class="op-snippet">
-                  <label>Rename Column Syntax:</label>
-                  <pre><code><span class="kw">ALTER TABLE</span> employees <span class="kw">RENAME COLUMN</span> emp_name <span class="kw">TO</span> full_name;</code></pre>
+                  <label>SQL Syntax Example:</label>
+                  <pre><code><span class="kw">ALTER TABLE</span> Pharmacy <span class="kw">RENAME COLUMN</span> phone <span class="kw">TO</span> phone_number;</code></pre>
                 </div>
               </div>
 
               <div class="op-card">
                 <div class="op-card-header">
                   <span class="op-index">Op 04</span>
-                  <h3>DROP</h3>
+                  <h3>DROP Column &amp; Constraints</h3>
                 </div>
-                <p>Permanently removes a column from the table or removes a constraint.</p>
+                <p>Permanently removes a column or constraint. Drop tables with CASCADE CONSTRAINTS to sever dependent foreign keys.</p>
                 <div class="op-snippet">
-                  <label>Drop Column Syntax:</label>
-                  <pre><code><span class="kw">ALTER TABLE</span> employees <span class="kw">DROP COLUMN</span> phone_number;</code></pre>
+                  <label>SQL Syntax Examples:</label>
+                  <pre><code><span class="kw">ALTER TABLE</span> Doctor <span class="kw">DROP CONSTRAINT</span> uq_doctor_name;
+<span class="kw">ALTER TABLE</span> Doctor <span class="kw">DROP COLUMN</span> email;
+<span class="kw">DROP TABLE</span> Prescription <span class="kw">CASCADE CONSTRAINTS</span>;
+<span class="kw">DROP TABLE</span> Patient <span class="kw">CASCADE CONSTRAINTS</span>;</code></pre>
                 </div>
               </div>
             </div>
@@ -429,381 +861,793 @@
         </div>
 
         <!-- ========================================== -->
-        <!-- MODULE 2: DML & QUERYING                   -->
+        <!-- MODULE 2: BASIC DATA RETRIEVAL (CH 1)      -->
         <!-- ========================================== -->
         <div id="module-view-2" class="module-view">
           <section class="hero-banner" style="border-left: 4px solid #2563eb; padding-left: 20px;">
-            <div class="hero-badge" style="background: rgba(37, 99, 235, 0.15); color: #3b82f6;">Data Manipulation Language Track</div>
-            <h1 class="hero-heading">Data Manipulation Language (DML) & SQL*Plus Scripting</h1>
+            <div class="hero-badge" style="background: rgba(37,99,235,0.1); color: #2563eb;">Oracle Fundamentals: Chapter 1</div>
+            <h1 class="hero-heading">Retrieving Data Using the SQL SELECT Statement</h1>
             <p class="hero-lead">
-              DML commands manage data within database tables. Master row insertion, column projection with mathematical calculations, case-sensitive aliases, string formatting with the alternative quote operator <code>q'[]'</code>, row filtering, multi-level sorting, and runtime substitution variables.
+              The <code>SELECT</code> statement is the workhorse of SQL queries. Master relational capabilities (Projection, Selection, Joins), arithmetic operator precedence, null arithmetic behaviors, case-sensitive column aliasing, string literals, and the alternative quote operator <code>q'[]'</code>.
             </p>
           </section>
 
-          <!-- Topic 04: INSERT & DESCRIBE -->
-          <article id="dml-insert" class="educational-module">
+          <!-- Topic 06: Capabilities & Rules -->
+          <article id="retrieval-capabilities" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #3b82f6;">Topic 04</span>
-              <h2>Row Insertion & Metadata Inspection</h2>
+              <span class="pill-badge">Topic 06</span>
+              <h2>Relational Retrieval Capabilities &amp; SQL Rules</h2>
               <p class="module-summary">
-                Populate tables with tuples and inspect table structures in client environments.
+                A relational database management system provides three distinct querying capabilities. Learn how Oracle executes projection, selection, and joins, along with SQL syntax formatting rules.
               </p>
             </header>
 
-            <div class="deep-dive-card">
-              <h3>1. Positional Row Insertion: <code>INSERT INTO ... VALUES</code></h3>
-              <div class="code-container">
-                <div class="code-header"><span>DML Statement</span></div>
-                <pre><code><span class="kw">INSERT INTO</span> departments <span class="kw">VALUES</span> (50, <span class="ph">'Shipping'</span>);</code></pre>
+            <div class="spec-grid">
+              <div class="spec-card">
+                <h4>📐 Projection</h4>
+                <p>Choose which columns in a table are returned by a query. You can choose as few or as many columns as needed.</p>
+              </div>
+              <div class="spec-card">
+                <h4>🎯 Selection</h4>
+                <p>Choose which rows in a table are returned by a query. Various criteria can be used to restrict rows (WHERE clause).</p>
+              </div>
+              <div class="spec-card">
+                <h4>🔗 Join</h4>
+                <p>Bring together data that is stored in different tables by specifying the links between them.</p>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>2. Schema Structure Inspection: <code>DESCRIBE</code> / <code>DESC</code></h3>
+              <h3>Oracle SQL Statement Rules</h3>
+              <ul class="erd-rel-list" style="margin-top: 10px;">
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> SQL statements are <strong>not case-sensitive</strong> (unless enclosed in quotes).</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> SQL statements can be entered on one or many lines.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> Keywords cannot be abbreviated or split across lines.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> Clauses are usually placed on separate lines for readability.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> In SQL*Plus / SQL Developer, each SQL statement must terminate with a semicolon (<code>;</code>).</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Topic 07: Arithmetic & Aliases -->
+          <article id="retrieval-aliases" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 07</span>
+              <h2>Arithmetic Expressions, Null Values &amp; Column Aliases</h2>
+              <p class="module-summary">
+                Use arithmetic operators in SELECT lists, understand how NULL interacts with arithmetic calculations, and format output headers with aliases.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>Operator Precedence &amp; Null Arithmetic</h3>
+              <p>
+                Multiplication (<code>*</code>) and division (<code>/</code>) take precedence over addition (<code>+</code>) and subtraction (<code>-</code>). Operators of the same priority are evaluated from left to right. Parentheses force prior evaluation.
+              </p>
+              <div class="callout-box">
+                <strong>CRITICAL CERTIFICATION RULE:</strong> If any column or value in an arithmetic expression is <code>NULL</code>, the result of the entire expression is automatically <code>NULL</code> (e.g., <code>12 * salary * commission_pct</code> evaluates to NULL if <code>commission_pct</code> is NULL).
+              </div>
               <div class="code-container">
-                <div class="code-header"><span>Client Command</span></div>
-                <pre><code><span class="kw">DESC</span> departments;</code></pre>
+                <div class="code-header"><span>Arithmetic Query</span></div>
+                <pre><code><span class="kw">SELECT</span> last_name, salary, 12 * salary + 100
+<span class="kw">FROM</span> employees;
+
+<span class="kw">SELECT</span> last_name, salary, 12 * (salary + 100)
+<span class="kw">FROM</span> employees;</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Column Aliases: Default vs. Double Quotes</h3>
+              <p>
+                A column alias renames a column heading. By default, alias headings appear in <strong>UPPERCASE</strong>. If the alias contains spaces, special characters, or requires case-sensitivity, it <strong>MUST</strong> be enclosed within double quotation marks (<code>"..."</code>). The <code>AS</code> keyword is optional.
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Alias Formats</span></div>
+                <pre><code><span class="kw">SELECT</span> last_name <span class="kw">AS</span> name, commission_pct comm
+<span class="kw">FROM</span> employees;
+
+<span class="kw">SELECT</span> last_name <span class="kw">AS</span> <span class="str">"Employee Name"</span>, salary * 12 <span class="kw">AS</span> <span class="str">"Annual Salary ($)"</span>
+<span class="kw">FROM</span> employees;</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 05: SELECT Projections & Formatting -->
-          <article id="dml-select" class="educational-module">
+          <!-- Topic 08: Concatenation & Quote Operator -->
+          <article id="retrieval-concat-quote" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #3b82f6;">Topic 05</span>
-              <h2>SELECT Projections, Calculations, Aliases & String Formatting</h2>
+              <span class="pill-badge">Topic 08</span>
+              <h2>Concatenation Operator (<code>||</code>) &amp; Alternative Quote (<code>q'[]'</code>)</h2>
               <p class="module-summary">
-                Retrieve data, suppress duplicates with <code>DISTINCT</code>, perform calculations, and format literals with <code>||</code> and <code>q'[]'</code>.
+                Link columns or character strings to other columns using the concatenation pipe operator, and handle embedded single quotes cleanly without escaping.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>1. Projection & Duplicate Suppression: <code>DISTINCT</code></h3>
+              <h3>Concatenation Operator (<code>||</code>) &amp; Literal Character Strings</h3>
+              <p>
+                A literal is a character, number, or date included in the SELECT statement. Character and date literal values must be enclosed within single quotation marks (<code>'...'</code>):
+              </p>
               <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT DISTINCT</span> department_id <span class="kw">FROM</span> employees;</code></pre>
+                <div class="code-header"><span>String Concatenation</span></div>
+                <pre><code><span class="kw">SELECT</span> first_name || <span class="str">' '</span> || last_name || <span class="str">' is a '</span> || job_id <span class="kw">AS</span> <span class="str">"Employee Details"</span>
+<span class="kw">FROM</span> employees;</code></pre>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>2. Arithmetic Calculations & Column Aliases</h3>
+              <h3>Alternative Quote (<code>q</code>) Operator</h3>
+              <p>
+                When a literal string contains an apostrophe or single quote (e.g. <code>Department's Manager</code>), duplicating quotes can become clumsy. Oracle provides the <code>q</code> operator: specify your own quote delimiter using brackets <code>[]</code>, braces <code>{}</code>, angle brackets <code>&lt;&gt;</code>, or parentheses <code>()</code>:
+              </p>
               <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT</span> last_name, 12 * salary <span class="kw">AS</span> annual_sal, 2 + salary * 10 <span class="ph">"Total Bonus"</span> <span class="kw">FROM</span> employees;</code></pre>
-              </div>
-            </div>
-
-            <div class="deep-dive-card">
-              <h3>3. String Concatenation (<code>||</code>) and The Quote Operator <code>q'[]'</code></h3>
-              <div class="code-container">
-                <div class="code-header"><span>Concatenation Examples</span></div>
-                <pre><code><span class="kw">SELECT</span> first_name || <span class="ph">q'[ is the department's top performer ]'</span> || last_name <span class="kw">FROM</span> employees;</code></pre>
+                <div class="code-header"><span>Alternative Quoting Syntax</span></div>
+                <pre><code><span class="kw">SELECT</span> department_name || <span class="kw">q'</span><span class="str">[ Department's Manager Id: ]</span><span class="kw">'</span> || manager_id <span class="kw">AS</span> <span class="str">"Department Info"</span>
+<span class="kw">FROM</span> departments;</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 06: WHERE Filtering & ORDER BY -->
-          <article id="dml-where-order" class="educational-module">
+          <!-- Topic 09: DISTINCT & DESCRIBE -->
+          <article id="retrieval-distinct-desc" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #3b82f6;">Topic 06</span>
-              <h2>Row Filtering (WHERE) & Result Sorting (ORDER BY)</h2>
+              <span class="pill-badge">Topic 09</span>
+              <h2>Suppressing Duplicates with <code>DISTINCT</code> &amp; The <code>DESCRIBE</code> Command</h2>
               <p class="module-summary">
-                Filter rows with relational comparisons, <code>BETWEEN</code>, <code>IN</code>, <code>IS NULL</code>, and <code>LIKE</code>, and sort results with <code>ORDER BY ... DESC</code>.
+                The default display of queries is all rows, including duplicate rows. Learn how to suppress duplicates and inspect table structures.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>1. Filtering with <code>WHERE</code> & Sorting with <code>ORDER BY</code></h3>
+              <h3>The <code>DISTINCT</code> Keyword</h3>
+              <p>
+                To eliminate duplicate rows in the result, include the <code>DISTINCT</code> keyword immediately after the <code>SELECT</code> keyword. <code>DISTINCT</code> applies to all columns listed in the projection list.
+              </p>
               <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT</span> first_name, department_id, salary
+                <div class="code-header"><span>Duplicate Elimination</span></div>
+                <pre><code><span class="kw">SELECT DISTINCT</span> department_id
+<span class="kw">FROM</span> employees;
+
+<span class="kw">SELECT DISTINCT</span> department_id, job_id
+<span class="kw">FROM</span> employees;</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Schema Inspection: <code>DESCRIBE</code> (or <code>DESC</code>)</h3>
+              <p>
+                In SQL*Plus and SQL Developer, use the <code>DESCRIBE</code> command to inspect the structure of a table (column names, nullability constraints, and data types):
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>SQL*Plus Command</span></div>
+                <pre><code><span class="kw">DESCRIBE</span> employees;
+<span class="cm">-- or shorthand:</span>
+<span class="kw">DESC</span> departments;</code></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- MODULE 3: RESTRICTING & SORTING (CH 2)     -->
+        <!-- ========================================== -->
+        <div id="module-view-3" class="module-view">
+          <section class="hero-banner" style="border-left: 4px solid #0d9488; padding-left: 20px;">
+            <div class="hero-badge" style="background: rgba(13,148,136,0.1); color: #0d9488;">Oracle Fundamentals: Chapter 2</div>
+            <h1 class="hero-heading">Restricting and Sorting Data</h1>
+            <p class="hero-lead">
+              Restrict the rows returned by using the <code>WHERE</code> clause with comparison, range, set, pattern matching, and null conditions. Sort rows using the <code>ORDER BY</code> clause, and customize queries dynamically at runtime with substitution variables.
+            </p>
+          </section>
+
+          <!-- Topic 10: Comparison & Range -->
+          <article id="restrict-operators" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 10</span>
+              <h2>Comparison Operators, <code>BETWEEN</code> &amp; <code>IN</code></h2>
+              <p class="module-summary">
+                Filter query results using standard comparison operators (<code>=</code>, <code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>, <code>&lt;&gt;</code>), inclusive range evaluations, and set membership checks.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>The <code>WHERE</code> Clause &amp; Comparison Operators</h3>
+              <p>
+                The <code>WHERE</code> clause follows immediately after the <code>FROM</code> clause. Character strings and dates must be enclosed in single quotation marks and are strictly <strong>case-sensitive</strong>.
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Filtering Examples</span></div>
+                <pre><code><span class="kw">SELECT</span> employee_id, last_name, job_id, department_id
 <span class="kw">FROM</span> employees
-<span class="kw">WHERE</span> salary >= 3000
+<span class="kw">WHERE</span> department_id = 90;
+
+<span class="kw">SELECT</span> last_name, job_id
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> last_name = <span class="str">'Whalen'</span>;</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Range Filtering with <code>BETWEEN ... AND</code></h3>
+              <p>
+                The <code>BETWEEN</code> operator tests whether a value falls within an <strong>inclusive</strong> range (lower limit <code>AND</code> upper limit). You must specify the lower limit first.
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Inclusive Range Query</span></div>
+                <pre><code><span class="kw">SELECT</span> last_name, salary
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> salary <span class="kw">BETWEEN</span> 2500 <span class="kw">AND</span> 3500;</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Set Membership with <code>IN</code></h3>
+              <p>
+                The <code>IN</code> operator tests for values in a specified list of expressions. It is functionally equivalent to a series of <code>OR</code> conditions:
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Membership Verification</span></div>
+                <pre><code><span class="kw">SELECT</span> employee_id, last_name, salary, manager_id
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> manager_id <span class="kw">IN</span> (100, 101, 201);</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 11: Pattern Matching & Nulls -->
+          <article id="restrict-pattern-null" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 11</span>
+              <h2>Pattern Matching with <code>LIKE</code>, The <code>ESCAPE</code> Clause &amp; <code>IS NULL</code></h2>
+              <p class="module-summary">
+                Perform wildcard searches using percent (<code>%</code>) and underscore (<code>_</code>), search for actual literal wildcard characters using ESCAPE, and test for unknown or absent values with <code>IS NULL</code>.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>Pattern Matching with Wildcards</h3>
+              <p>
+                The <code>LIKE</code> operator performs wildcard searches:
+              </p>
+              <ul class="erd-rel-list" style="margin: 10px 0;">
+                <li class="erd-rel-item"><span class="erd-rel-arrow">%</span> Matches zero or many characters.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">_</span> Matches exactly one character.</li>
+              </ul>
+              <div class="code-container">
+                <div class="code-header"><span>Wildcard Searches</span></div>
+                <pre><code><span class="cm">-- Names beginning with 'S':</span>
+<span class="kw">SELECT</span> first_name <span class="kw">FROM</span> employees <span class="kw">WHERE</span> first_name <span class="kw">LIKE</span> <span class="str">'S%'</span>;
+
+<span class="cm">-- Names where the second letter is 'o':</span>
+<span class="kw">SELECT</span> last_name <span class="kw">FROM</span> employees <span class="kw">WHERE</span> last_name <span class="kw">LIKE</span> <span class="str">'_o%'</span>;</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>The <code>ESCAPE</code> Identifier</h3>
+              <p>
+                When you need to search for an actual <code>%</code> or <code>_</code> character in data, use the <code>ESCAPE</code> identifier to specify an escape character:
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Escaping Wildcard Characters</span></div>
+                <pre><code><span class="cm">-- Search for job IDs that contain the pattern 'SA_':</span>
+<span class="kw">SELECT</span> employee_id, last_name, job_id
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> job_id <span class="kw">LIKE</span> <span class="str">'%SA\_%'</span> <span class="kw">ESCAPE</span> <span class="str">''</span>;</code></pre>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Null Testing: <code>IS NULL</code> and <code>IS NOT NULL</code></h3>
+              <p>
+                Because <code>NULL</code> represents an unknown value, it cannot be tested with equality operators (<code>= NULL</code> always evaluates to FALSE). You must use <code>IS NULL</code> or <code>IS NOT NULL</code>:
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Null Verification</span></div>
+                <pre><code><span class="kw">SELECT</span> last_name, manager_id
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> manager_id <span class="kw">IS NULL</span>;</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 12: Logical Operators & Precedence -->
+          <article id="restrict-logical-precedence" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 12</span>
+              <h2>Logical Operators &amp; Precedence Rules</h2>
+              <p class="module-summary">
+                Combine multiple conditions using <code>AND</code>, <code>OR</code>, and <code>NOT</code>. Master operator precedence to avoid unintended query logic.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>Evaluation Hierarchy</h3>
+              <div class="spec-grid">
+                <div class="spec-card">
+                  <h4>1. Comparison Operators</h4>
+                  <p><code>=</code>, <code>&lt;&gt;</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>, <code>BETWEEN</code>, <code>IN</code>, <code>LIKE</code>, <code>IS NULL</code></p>
+                </div>
+                <div class="spec-card">
+                  <h4>2. NOT Operator</h4>
+                  <p>Inverts the logical truth value of a condition.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>3. AND Operator</h4>
+                  <p>Evaluated before <code>OR</code>. Both component conditions must be TRUE.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>4. OR Operator</h4>
+                  <p>Lowest priority among logical operators. Evaluated last.</p>
+                </div>
+              </div>
+              <div class="callout-box">
+                <strong>BEST PRACTICE:</strong> Always use parentheses to override default precedence or clarify intended evaluation order for maintenance programmers.
+              </div>
+              <div class="code-container">
+                <div class="code-header"><span>Overriding Precedence with Parentheses</span></div>
+                <pre><code><span class="kw">SELECT</span> last_name, department_id, salary
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> (department_id = 60 <span class="kw">OR</span> department_id = 80)
+  <span class="kw">AND</span> salary &gt; 10000;</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 13: ORDER BY Clause -->
+          <article id="sorting-order-by" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 13</span>
+              <h2>Sorting Data with the <code>ORDER BY</code> Clause</h2>
+              <p class="module-summary">
+                Sort rows in ascending (<code>ASC</code>, default) or descending (<code>DESC</code>) order. Sort by column name, column alias, numeric column position, or multiple columns.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>Sorting Rules &amp; Nulls Placement</h3>
+              <ul class="erd-rel-list" style="margin-bottom: 12px;">
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> In <strong>ASCENDING</strong> order, numeric values display lowest to highest, date values display earliest to latest, character values display alphabetically, and <code>NULL</code> values appear <strong>last</strong>.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> In <strong>DESCENDING</strong> order, the reverse occurs, and <code>NULL</code> values appear <strong>first</strong>.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> The <code>ORDER BY</code> clause is always the <strong>last clause</strong> in a SQL statement.</li>
+              </ul>
+              <div class="code-container">
+                <div class="code-header"><span>Sorting Variations</span></div>
+                <pre><code><span class="cm">-- 1. Sort by column alias:</span>
+<span class="kw">SELECT</span> employee_id, last_name, salary * 12 annsal
+<span class="kw">FROM</span> employees
+<span class="kw">ORDER BY</span> annsal <span class="kw">DESC</span>;
+
+<span class="cm">-- 2. Sort by numeric column position:</span>
+<span class="kw">SELECT</span> last_name, job_id, department_id, hire_date
+<span class="kw">FROM</span> employees
+<span class="kw">ORDER BY</span> 3; <span class="cm">-- sorts by department_id</span>
+
+<span class="cm">-- 3. Multi-column sorting:</span>
+<span class="kw">SELECT</span> last_name, department_id, salary
+<span class="kw">FROM</span> employees
 <span class="kw">ORDER BY</span> department_id <span class="kw">ASC</span>, salary <span class="kw">DESC</span>;</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 07: Substitution Variables -->
-          <article id="dml-sub-vars" class="educational-module">
+          <!-- Topic 14: Substitution Variables -->
+          <article id="substitution-vars" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #3b82f6;">Topic 07</span>
-              <h2>SQL*Plus Substitution Variables (<code>&</code>, <code>&&</code>, <code>DEFINE</code>, <code>UNDEFINE</code>)</h2>
+              <span class="pill-badge">Topic 14</span>
+              <h2>Substitution Variables (<code>&amp;</code>, <code>&amp;&amp;</code>, <code>DEFINE</code>, <code>UNDEFINE</code>)</h2>
               <p class="module-summary">
-                Inject runtime parameters dynamically into queries without hardcoding values.
+                Create dynamic interactive queries in SQL*Plus using single ampersand (<code>&amp;</code>) for one-time prompts, double ampersand (<code>&amp;&amp;</code>) for session reuse, and control variable lifecycle with <code>DEFINE</code> and <code>SET VERIFY ON</code>.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>1. Session Variable Commands: <code>DEFINE</code> & <code>UNDEFINE</code></h3>
-              <div class="code-container">
-                <div class="code-header"><span>Session Variable Commands</span></div>
-                <pre><code><span class="kw">DEFINE</span> &amp;target_dept = 50;
-<span class="kw">UNDEFINE</span> &amp;target_dept;</code></pre>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- MODULE 3: SINGLE-ROW FUNCTIONS             -->
-        <!-- ========================================== -->
-        <div id="module-view-3" class="module-view">
-          <section class="hero-banner" style="border-left: 4px solid #10b981; padding-left: 20px;">
-            <div class="hero-badge" style="background: rgba(16, 185, 129, 0.15); color: #10b981;">Single-Row Functions Track</div>
-            <h1 class="hero-heading">Single-Row Functions: Character, Numeric & Date Calculations</h1>
-            <p class="hero-lead">
-              Single-row functions process one row at a time and return exactly one result per row. They can be nested to arbitrary depths and used in <code>SELECT</code>, <code>WHERE</code>, and <code>ORDER BY</code> clauses.
-            </p>
-          </section>
-
-          <!-- Topic 08: Case Conversion -->
-          <article id="fn-char-case" class="educational-module">
-            <header class="module-header">
-              <span class="pill-badge" style="color: #10b981;">Topic 08</span>
-              <h2>Case-Conversion Character Functions</h2>
-              <p class="module-summary">Normalize strings to lowercase (<code>LOWER</code>), UPPERCASE (<code>UPPER</code>), or Title Case (<code>INITCAP</code>).</p>
-            </header>
-
-            <div class="deep-dive-card">
-              <h3>Syntax & Demonstration</h3>
-              <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT</span> <span class="kw">LOWER</span>(<span class="ph">'DATABASE'</span>), <span class="kw">UPPER</span>(<span class="ph">'john'</span>), <span class="kw">INITCAP</span>(<span class="ph">'oracle sql master'</span>) <span class="kw">FROM</span> dual;</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <!-- Topic 09: Character Manipulation -->
-          <article id="fn-char-manip" class="educational-module">
-            <header class="module-header">
-              <span class="pill-badge" style="color: #10b981;">Topic 09</span>
-              <h2>Character Manipulation Functions</h2>
-              <p class="module-summary">Extract substrings, calculate lengths, search for substrings using positive and negative indices, pad characters, replace patterns, and trim bounding characters.</p>
-            </header>
-
-            <div class="deep-dive-card">
-              <h3>Forward & Negative Index Substring Searching: <code>INSTR</code></h3>
+              <h3>Single Ampersand (<code>&amp;</code>) vs. Double Ampersand (<code>&amp;&amp;</code>)</h3>
               <p>
-                When <code>start_index</code> is negative in <code>INSTR(string, target, -1)</code>, Oracle scans backwards from the end of the string from right to left, yet always reports the match position counting from the beginning of the string (1-based index).
+                Use <code>&amp;var</code> to prompt the user every time the command runs. If the variable is used for strings or dates, enclose it in single quotes (<code>'&amp;dept_name'</code>). Use <code>&amp;&amp;var</code> to prompt once and define the variable for the entire session.
               </p>
               <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT</span> <span class="kw">INSTR</span>(<span class="ph">'Corporate Floor'</span>, <span class="ph">'or'</span>, 1) <span class="kw">AS</span> first_or, <span class="kw">INSTR</span>(<span class="ph">'Corporate Floor'</span>, <span class="ph">'or'</span>, -1) <span class="kw">AS</span> last_or <span class="kw">FROM</span> dual;
-<span class="cm">-- Returns: 2 and 14</span></code></pre>
-              </div>
-            </div>
-          </article>
+                <div class="code-header"><span>SQL*Plus Substitution Script</span></div>
+                <pre><code><span class="cm">-- One-time prompt:</span>
+<span class="kw">SELECT</span> employee_id, last_name, salary
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE</span> department_id = &amp;dept_id;
 
-          <!-- Topic 10: Numeric Processing -->
-          <article id="fn-numeric" class="educational-module">
-            <header class="module-header">
-              <span class="pill-badge" style="color: #10b981;">Topic 10</span>
-              <h2>Numeric Processing: ROUND, TRUNC & MOD</h2>
-              <p class="module-summary">Precision rounding, truncation across positive, zero, and negative index zones, and remainder calculation.</p>
-            </header>
+<span class="cm">-- Persistent session reuse:</span>
+<span class="kw">SELECT</span> employee_id, last_name, &amp;&amp;column_name
+<span class="kw">FROM</span> employees
+<span class="kw">ORDER BY</span> &amp;column_name;
 
-            <div class="deep-dive-card">
-              <h3>Syntax & Demonstration</h3>
-              <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT</span> <span class="kw">ROUND</span>(45.926, 2), <span class="kw">TRUNC</span>(45.926, 0), <span class="kw">MOD</span>(17, 5) <span class="kw">FROM</span> dual;</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <!-- Topic 11: Date Functions -->
-          <article id="fn-date" class="educational-module">
-            <header class="module-header">
-              <span class="pill-badge" style="color: #10b981;">Topic 11</span>
-              <h2>Date Arithmetic & Interval Calculations</h2>
-              <p class="module-summary">Calculate calendar month differences, milestone additions, weekday lookups, and month-end projections.</p>
-            </header>
-
-            <div class="deep-dive-card">
-              <h3>Syntax & Demonstration</h3>
-              <div class="code-container">
-                <div class="code-header"><span>SQL Statement</span></div>
-                <pre><code><span class="kw">SELECT</span> <span class="kw">MONTHS_BETWEEN</span>(<span class="ph">'01-SEP-2024'</span>, <span class="ph">'01-JAN-2024'</span>), <span class="kw">ADD_MONTHS</span>(<span class="ph">'15-JAN-2024'</span>, 6), <span class="kw">LAST_DAY</span>(<span class="ph">'14-FEB-2024'</span>) <span class="kw">FROM</span> dual;</code></pre>
+<span class="cm">-- Managing variables:</span>
+<span class="kw">DEFINE</span> dept_num = 60;
+<span class="kw">UNDEFINE</span> dept_num;
+<span class="kw">SET VERIFY ON</span>; <span class="cm">-- Displays old and new SQL statement text before execution</span></code></pre>
               </div>
             </div>
           </article>
         </div>
 
         <!-- ========================================== -->
-        <!-- MODULE 4: GROUP FUNCTIONS & AGGREGATION    -->
+        <!-- MODULE 4: SINGLE-ROW FUNCTIONS (CH 3)      -->
         <!-- ========================================== -->
         <div id="module-view-4" class="module-view">
-          <section class="hero-banner" style="border-left: 4px solid #8b5cf6; padding-left: 20px;">
-            <div class="hero-badge" style="background: rgba(139, 92, 246, 0.15); color: #8b5cf6;">Enterprise Analytics & Aggregation Track</div>
-            <h1 class="hero-heading">Group & Aggregate Functions: Statistical Analysis, Partitioning & Filtering</h1>
+          <section class="hero-banner" style="border-left: 4px solid #10b981; padding-left: 20px;">
+            <div class="hero-badge" style="background: rgba(16,185,129,0.1); color: #10b981;">Oracle Fundamentals: Chapter 3</div>
+            <h1 class="hero-heading">Single-Row Functions &amp; Dual Table Processing</h1>
             <p class="hero-lead">
-              Unlike single-row functions that return one result per input row, Group (Aggregate) Functions operate across entire sets of rows to produce a single consolidated summary value per group. Master aggregate fundamentals, null exclusion, <code>GROUP BY</code> partition architecture, post-aggregation <code>HAVING</code> filters, and aggregate function nesting.
+              Single-row functions operate on each row retrieved and return exactly one result per row. Master case conversion, string manipulation (including forward and negative indices), numerical calculations, 7-byte dates, century logic (RR vs YY), and calendar navigation functions.
             </p>
           </section>
 
-          <!-- Topic 12: Aggregate Fundamentals -->
+          <!-- Topic 15: Case Conversion -->
+          <article id="fn-char-case" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 15</span>
+              <h2>Case Conversion Functions</h2>
+              <p class="module-summary">
+                Convert string data capitalization for display normalization or case-insensitive search queries.
+              </p>
+            </header>
+
+            <div class="spec-grid">
+              <div class="spec-card">
+                <h4><code>LOWER(str)</code></h4>
+                <p>Converts all characters to lowercase: <code>LOWER('SQL Course')</code> &rarr; <code>'sql course'</code></p>
+              </div>
+              <div class="spec-card">
+                <h4><code>UPPER(str)</code></h4>
+                <p>Converts all characters to uppercase: <code>UPPER('SQL Course')</code> &rarr; <code>'SQL COURSE'</code></p>
+              </div>
+              <div class="spec-card">
+                <h4><code>INITCAP(str)</code></h4>
+                <p>Capitalizes the first letter of each word and sets all others to lowercase: <code>INITCAP('sQL cOUrse')</code> &rarr; <code>'Sql Course'</code></p>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Case-Insensitive Searching</h3>
+              <div class="code-container">
+                <div class="code-header"><span>Normalized Search Query</span></div>
+                <pre><code><span class="kw">SELECT</span> employee_id, last_name, department_id
+<span class="kw">FROM</span> employees
+<span class="kw">WHERE LOWER</span>(last_name) = <span class="str">'higgins'</span>;</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 16: Character Manipulation -->
+          <article id="fn-char-manip" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 16</span>
+              <h2>Character Manipulation Functions (Forward &amp; Negative Indices)</h2>
+              <p class="module-summary">
+                Master <code>CONCAT</code>, <code>SUBSTR</code>, <code>LENGTH</code>, <code>INSTR</code>, <code>LPAD</code>, <code>RPAD</code>, <code>REPLACE</code>, and <code>TRIM</code>.
+              </p>
+            </header>
+
+            <div class="operations-container">
+              <div class="op-card">
+                <div class="op-card-header">
+                  <span class="op-index">FN 01</span>
+                  <h3>CONCAT &amp; LENGTH</h3>
+                </div>
+                <p><code>CONCAT(s1, s2)</code> links two strings. <code>LENGTH(s)</code> returns character count.</p>
+                <div class="op-snippet">
+                  <pre><code><span class="kw">SELECT CONCAT</span>(<span class="str">'Hello'</span>, <span class="str">'World'</span>), <span class="kw">LENGTH</span>(<span class="str">'Oracle'</span>) <span class="kw">FROM</span> dual;
+<span class="cm">-- Returns 'HelloWorld' and 6</span></code></pre>
+                </div>
+              </div>
+
+              <div class="op-card">
+                <div class="op-card-header">
+                  <span class="op-index">FN 02</span>
+                  <h3>SUBSTR (Positive &amp; Negative)</h3>
+                </div>
+                <p>Extracts characters. Start index 1 begins at left. A negative start counts from the string end backwards.</p>
+                <div class="op-snippet">
+                  <pre><code><span class="kw">SELECT SUBSTR</span>(<span class="str">'HelloWorld'</span>, 1, 5) <span class="kw">FROM</span> dual; <span class="cm">-- 'Hello'</span>
+<span class="kw">SELECT SUBSTR</span>(<span class="str">'HelloWorld'</span>, -5, 5) <span class="kw">FROM</span> dual; <span class="cm">-- 'World'</span></code></pre>
+                </div>
+              </div>
+
+              <div class="op-card">
+                <div class="op-card-header">
+                  <span class="op-index">FN 03</span>
+                  <h3>INSTR (Forward &amp; Negative Index)</h3>
+                </div>
+                <p>Finds position of target string. Negative start parameter searches backward from string tail.</p>
+                <div class="op-snippet">
+                  <pre><code><span class="kw">SELECT INSTR</span>(<span class="str">'HelloWorld'</span>, <span class="str">'W'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- 6</span>
+<span class="kw">SELECT INSTR</span>(<span class="str">'test_app_test'</span>, <span class="str">'test'</span>, -1) <span class="kw">FROM</span> dual; <span class="cm">-- 10</span></code></pre>
+                </div>
+              </div>
+
+              <div class="op-card">
+                <div class="op-card-header">
+                  <span class="op-index">FN 04</span>
+                  <h3>LPAD, RPAD, REPLACE &amp; TRIM</h3>
+                </div>
+                <p>Pad strings to specified length, substitute pattern matches, or trim bounding character sets.</p>
+                <div class="op-snippet">
+                  <pre><code><span class="kw">SELECT LPAD</span>(salary, 10, <span class="str">'*'</span>), <span class="kw">RPAD</span>(salary, 10, <span class="str">'*'</span>) <span class="kw">FROM</span> employees;
+<span class="kw">SELECT REPLACE</span>(<span class="str">'JACK and JUE'</span>, <span class="str">'J'</span>, <span class="str">'BL'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- 'BLACK and BLUE'</span>
+<span class="kw">SELECT TRIM</span>(<span class="str">'H'</span> <span class="kw">FROM</span> <span class="str">'HelloWorldH'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- 'elloWorld'</span></code></pre>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 17: Numeric & DUAL -->
+          <article id="fn-numeric" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 17</span>
+              <h2>Numeric Processing &amp; The <code>DUAL</code> Dummy Table</h2>
+              <p class="module-summary">
+                Perform rounding, truncation, and modulus calculations. Use Oracle's sys-owned single-row table <code>DUAL</code> for standalone evaluations.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>The <code>DUAL</code> Table</h3>
+              <p>
+                <code>DUAL</code> is a dummy table owned by user <code>SYS</code> containing one column named <code>DUMMY</code> and exactly one row with the value <code>'X'</code>. It is used to evaluate expressions, functions, and system dates without querying physical application tables.
+              </p>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>ROUND, TRUNC &amp; MOD Rules</h3>
+              <div class="spec-grid">
+                <div class="spec-card">
+                  <h4><code>ROUND(n, d)</code></h4>
+                  <p>Positive <code>d</code> rounds to <code>d</code> decimal places. Zero rounds to integer. Negative <code>d</code> rounds to digits left of decimal point (tens, hundreds).</p>
+                </div>
+                <div class="spec-card">
+                  <h4><code>TRUNC(n, d)</code></h4>
+                  <p>Truncates <code>n</code> to <code>d</code> decimal places without rounding. Negative <code>d</code> truncates digits to left of decimal point to zero.</p>
+                </div>
+                <div class="spec-card">
+                  <h4><code>MOD(m, n)</code></h4>
+                  <p>Returns the remainder of <code>m</code> divided by <code>n</code>.</p>
+                </div>
+              </div>
+              <div class="code-container">
+                <div class="code-header"><span>Numeric Demonstrations</span></div>
+                <pre><code><span class="kw">SELECT ROUND</span>(45.923, 2), <span class="kw">ROUND</span>(45.923, 0), <span class="kw">ROUND</span>(45.923, -1) <span class="kw">FROM</span> dual;
+<span class="cm">-- 45.92, 46, 50</span>
+
+<span class="kw">SELECT TRUNC</span>(45.923, 2), <span class="kw">TRUNC</span>(45.923, 0), <span class="kw">TRUNC</span>(45.923, -1) <span class="kw">FROM</span> dual;
+<span class="cm">-- 45.92, 45, 40</span>
+
+<span class="kw">SELECT MOD</span>(1600, 300) <span class="kw">FROM</span> dual;
+<span class="cm">-- 100</span></code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 18: Dates, RR vs YY & SYSDATE -->
+          <article id="fn-date-sysdate" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 18</span>
+              <h2>Oracle Date Format, <code>RR</code> vs. <code>YY</code> &amp; <code>SYSDATE</code></h2>
+              <p class="module-summary">
+                Oracle stores dates internally as 7-byte numbers (Century, Year, Month, Day, Hour, Minute, Second). Learn date arithmetic and century resolution rules.
+              </p>
+            </header>
+
+            <div class="deep-dive-card">
+              <h3>The <code>RR</code> vs. <code>YY</code> Century Format Logic</h3>
+              <p>
+                When two-digit years are entered into Oracle, the <code>RR</code> format resolves whether the date belongs to the 20th (1900s) or 21st (2000s) century based on the current year:
+              </p>
+              <div class="spec-grid">
+                <div class="spec-card">
+                  <h4>Current Year 00–49</h4>
+                  <p>Specified year 00–49 &rarr; <strong>Current Century</strong>.<br>Specified year 50–99 &rarr; <strong>Previous Century</strong> (e.g. 95 &rarr; 1995).</p>
+                </div>
+                <div class="spec-card">
+                  <h4>Current Year 50–99</h4>
+                  <p>Specified year 00–49 &rarr; <strong>Next Century</strong>.<br>Specified year 50–99 &rarr; <strong>Current Century</strong>.</p>
+                </div>
+                <div class="spec-card">
+                  <h4>The <code>YY</code> Format</h4>
+                  <p>Always interprets the year as the <strong>current century</strong> regardless of the value (e.g. '95' in 2026 &rarr; 2095!).</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Date Arithmetic</h3>
+              <p>
+                Adding or subtracting a numeric value to/from a date increments or decrements the date by that number of days:
+              </p>
+              <div class="code-container">
+                <div class="code-header"><span>Date Arithmetic Operations</span></div>
+                <pre><code><span class="kw">SELECT SYSDATE</span>, <span class="kw">SYSDATE</span> + 7 <span class="kw">AS</span> next_week, <span class="kw">SYSDATE</span> - 1 <span class="kw">AS</span> yesterday <span class="kw">FROM</span> dual;
+<span class="cm">-- Subtracting two dates yields the number of days between them:</span>
+<span class="kw">SELECT</span> last_name, (<span class="kw">SYSDATE</span> - hire_date) / 7 <span class="kw">AS</span> weeks_employed <span class="kw">FROM</span> employees;</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Topic 19: Date Functions -->
+          <article id="fn-date-funcs" class="educational-module">
+            <header class="module-header">
+              <span class="pill-badge">Topic 19</span>
+              <h2>Calendar Date Functions: <code>MONTHS_BETWEEN</code>, <code>ADD_MONTHS</code>, <code>NEXT_DAY</code>, <code>LAST_DAY</code>, <code>ROUND</code> &amp; <code>TRUNC</code></h2>
+              <p class="module-summary">
+                Perform calendar navigation, interval calculations, and round or truncate dates by month and year.
+              </p>
+            </header>
+
+            <div class="spec-grid">
+              <div class="spec-card">
+                <h4><code>MONTHS_BETWEEN(d1, d2)</code></h4>
+                <p>Returns the number of months between dates <code>d1</code> and <code>d2</code>. Can be positive or fractional.</p>
+              </div>
+              <div class="spec-card">
+                <h4><code>ADD_MONTHS(d, n)</code></h4>
+                <p>Adds <code>n</code> calendar months to date <code>d</code>.</p>
+              </div>
+              <div class="spec-card">
+                <h4><code>NEXT_DAY(d, 'day')</code></h4>
+                <p>Returns the date of the next named day of the week following date <code>d</code>.</p>
+              </div>
+              <div class="spec-card">
+                <h4><code>LAST_DAY(d)</code></h4>
+                <p>Returns the date of the last day of the month containing <code>d</code>.</p>
+              </div>
+            </div>
+
+            <div class="deep-dive-card">
+              <h3>Date <code>ROUND</code> and <code>TRUNC</code></h3>
+              <div class="code-container">
+                <div class="code-header"><span>Date Functions Demonstrations</span></div>
+                <pre><code><span class="kw">SELECT MONTHS_BETWEEN</span>(<span class="str">'01-SEP-05'</span>, <span class="str">'11-JAN-04'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- 19.6774194</span>
+<span class="kw">SELECT ADD_MONTHS</span>(<span class="str">'31-JAN-96'</span>, 8) <span class="kw">FROM</span> dual; <span class="cm">-- '30-SEP-96'</span>
+<span class="kw">SELECT NEXT_DAY</span>(<span class="str">'01-SEP-95'</span>, <span class="str">'FRIDAY'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- '08-SEP-95'</span>
+<span class="kw">SELECT LAST_DAY</span>(<span class="str">'01-FEB-95'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- '28-FEB-95'</span>
+
+<span class="cm">-- Date ROUND &amp; TRUNC:</span>
+<span class="kw">SELECT ROUND</span>(<span class="kw">TO_DATE</span>(<span class="str">'25-JUL-03'</span>), <span class="str">'MONTH'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- '01-AUG-03' (16th or later rounds up)</span>
+<span class="kw">SELECT TRUNC</span>(<span class="kw">TO_DATE</span>(<span class="str">'25-JUL-03'</span>), <span class="str">'MONTH'</span>) <span class="kw">FROM</span> dual; <span class="cm">-- '01-JUL-03'</span>
+<span class="kw">SELECT ROUND</span>(<span class="kw">TO_DATE</span>(<span class="str">'25-JUL-03'</span>), <span class="str">'YEAR'</span>) <span class="kw">FROM</span> dual;  <span class="cm">-- '01-JAN-04' (July 1st or later rounds up)</span>
+<span class="kw">SELECT TRUNC</span>(<span class="kw">TO_DATE</span>(<span class="str">'25-JUL-03'</span>), <span class="str">'YEAR'</span>) <span class="kw">FROM</span> dual;   <span class="cm">-- '01-JAN-03'</span></code></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- MODULE 5: REPORTING AGGREGATED DATA (CH 5) -->
+        <!-- ========================================== -->
+        <div id="module-view-5" class="module-view">
+          <section class="hero-banner" style="border-left: 4px solid #8b5cf6; padding-left: 20px;">
+            <div class="hero-badge" style="background: rgba(139,92,246,0.1); color: #8b5cf6;">Oracle Fundamentals: Chapter 5</div>
+            <h1 class="hero-heading">Reporting Aggregated Data: Group Functions &amp; Partitioning</h1>
+            <p class="hero-lead">
+              Group functions operate on sets of rows to give one result per group. Master statistical aggregation, null handling with <code>NVL</code>, <code>GROUP BY</code> validation rules, <code>HAVING</code> restrictions, and aggregate function nesting.
+            </p>
+          </section>
+
+          <!-- Topic 20: Aggregate Fundamentals -->
           <article id="grp-fundamentals" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #8b5cf6;">Topic 12</span>
-              <h2>Aggregate Fundamentals: AVG, SUM, MIN, and MAX</h2>
+              <span class="pill-badge">Topic 20</span>
+              <h2>Group Function Fundamentals &amp; Data Type Compatibility</h2>
               <p class="module-summary">
-                Understand statistical data operations, data type compatibility constraints, and the fundamental universal rule of null handling in aggregate mathematics.
+                Understand the 5 primary aggregate functions, data type restrictions, and how group functions automatically ignore NULL values.
               </p>
             </header>
 
-            <div class="deep-dive-card">
-              <h3>1. Data Type Compatibility Rules</h3>
-              <div class="constraint-table-wrapper">
-                <table class="specs-table">
-                  <thead>
-                    <tr>
-                      <th>Aggregate Function</th>
-                      <th>Permitted Data Types</th>
-                      <th>Relational & Mathematical Purpose</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><code>AVG(column)</code></td>
-                      <td><strong>Numeric Only</strong></td>
-                      <td>Computes the arithmetic mean of all non-null values in the group.</td>
-                    </tr>
-                    <tr>
-                      <td><code>SUM(column)</code></td>
-                      <td><strong>Numeric Only</strong></td>
-                      <td>Calculates the cumulative mathematical total of non-null values in the group.</td>
-                    </tr>
-                    <tr>
-                      <td><code>MIN(column)</code></td>
-                      <td><strong>Numeric, Character, Date</strong></td>
-                      <td>Returns the minimum value: lowest number, earliest chronological date, or first alphabetical string (A-Z).</td>
-                    </tr>
-                    <tr>
-                      <td><code>MAX(column)</code></td>
-                      <td><strong>Numeric, Character, Date</strong></td>
-                      <td>Returns the maximum value: highest number, latest chronological date, or last alphabetical string (Z-A).</td>
-                    </tr>
-                  </tbody>
-                </table>
+            <div class="spec-grid">
+              <div class="spec-card">
+                <h4><code>AVG([DISTINCT|ALL] n)</code></h4>
+                <p>Average value of <code>n</code>, ignoring null values. <strong>Numeric data types only</strong>.</p>
+              </div>
+              <div class="spec-card">
+                <h4><code>SUM([DISTINCT|ALL] n)</code></h4>
+                <p>Sum of values of <code>n</code>, ignoring null values. <strong>Numeric data types only</strong>.</p>
+              </div>
+              <div class="spec-card">
+                <h4><code>MIN(expr)</code></h4>
+                <p>Minimum value of <code>expr</code>. Works with <strong>Numeric, Character, and Date</strong> data types.</p>
+              </div>
+              <div class="spec-card">
+                <h4><code>MAX(expr)</code></h4>
+                <p>Maximum value of <code>expr</code>. Works with <strong>Numeric, Character, and Date</strong> data types.</p>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>2. The Universal Null Rule for Group Functions</h3>
+              <h3>Null Exclusion Behavior</h3>
               <p>
-                <strong>Critical Rule:</strong> All aggregate functions automatically <strong>ignore null values</strong> in the specified column before performing calculations.
+                All group functions ignore null values in the column. If 10 employees exist, but only 4 receive a commission, <code>AVG(commission_pct)</code> divides the sum by 4, not 10.
               </p>
               <div class="code-container">
-                <div class="code-header"><span>Statistical Query Example</span></div>
-                <pre><code><span class="kw">SELECT</span> 
-    <span class="kw">AVG</span>(salary) <span class="kw">AS</span> avg_sal,
-    <span class="kw">SUM</span>(salary) <span class="kw">AS</span> total_payroll,
-    <span class="kw">MIN</span>(salary) <span class="kw">AS</span> min_sal,
-    <span class="kw">MAX</span>(salary) <span class="kw">AS</span> max_sal
+                <div class="code-header"><span>Group Function Aggregation</span></div>
+                <pre><code><span class="kw">SELECT AVG</span>(salary) <span class="kw">AS</span> avg_sal, <span class="kw">SUM</span>(salary) <span class="kw">AS</span> total_payroll,
+       <span class="kw">MIN</span>(salary) <span class="kw">AS</span> min_sal, <span class="kw">MAX</span>(salary) <span class="kw">AS</span> max_sal
 <span class="kw">FROM</span> employees
-<span class="kw">WHERE</span> job_id <span class="kw">LIKE</span> <span class="ph">'%REP'</span>;</code></pre>
-              </div>
-            </div>
+<span class="kw">WHERE</span> job_id <span class="kw">LIKE</span> <span class="str">'%REP'</span>;
 
-            <div class="deep-dive-card">
-              <h3>3. MIN and MAX with Date and Character Data</h3>
-              <p>
-                Because character strings and calendar dates have deterministic ordering in Oracle, <code>MIN</code> and <code>MAX</code> seamlessly identify seniority dates and alphabetical bounds:
-              </p>
-              <div class="code-container">
-                <div class="code-header"><span>Date & Character Aggregation</span></div>
-                <pre><code><span class="kw">SELECT</span> 
-    <span class="kw">MIN</span>(hire_date) <span class="kw">AS</span> earliest_hire,
-    <span class="kw">MAX</span>(hire_date) <span class="kw">AS</span> latest_hire,
-    <span class="kw">MIN</span>(last_name) <span class="kw">AS</span> first_alphabetical,
-    <span class="kw">MAX</span>(last_name) <span class="kw">AS</span> last_alphabetical
+<span class="cm">-- MIN and MAX with Date and Character data:</span>
+<span class="kw">SELECT MIN</span>(hire_date) <span class="kw">AS</span> earliest_hire, <span class="kw">MAX</span>(hire_date) <span class="kw">AS</span> latest_hire,
+       <span class="kw">MIN</span>(last_name) <span class="kw">AS</span> first_alpha,   <span class="kw">MAX</span>(last_name) <span class="kw">AS</span> last_alpha
 <span class="kw">FROM</span> employees;</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 13: Row Counting & NVL Substitution -->
+          <!-- Topic 21: Row Counting & NVL -->
           <article id="grp-counting-nulls" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #8b5cf6;">Topic 13</span>
-              <h2>Row Counting Architectures: COUNT(*), COUNT(col), and NVL Inclusion</h2>
+              <span class="pill-badge">Topic 21</span>
+              <h2>Row Counting &amp; Forcing Null Inclusion with <code>NVL</code></h2>
               <p class="module-summary">
-                Distinguish between total table row counting, non-null attribute counting, distinct value counting, and utilizing NVL to force null values into statistical calculations.
+                Contrast <code>COUNT(*)</code>, <code>COUNT(col)</code>, and <code>COUNT(DISTINCT col)</code>, and use <code>NVL</code> to include null rows in statistical averages.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>1. The Three Forms of the <code>COUNT</code> Function</h3>
-              <ul class="clean-list" style="margin-bottom: 14px;">
-                <li><code>COUNT(*)</code>: Returns the total count of rows meeting the query criteria, <strong>including rows with nulls and duplicate values</strong>.</li>
-                <li><code>COUNT(column)</code>: Returns the count of rows where <code>column</code> contains a <strong>non-null</strong> value.</li>
-                <li><code>COUNT(DISTINCT column)</code>: Returns the count of <strong>unique, distinct, non-null values</strong> found in that column.</li>
+              <h3>The Three Forms of <code>COUNT</code></h3>
+              <ul class="erd-rel-list" style="margin-bottom: 12px;">
+                <li class="erd-rel-item"><span class="erd-rel-arrow">1.</span> <code>COUNT(*)</code> &rarr; Returns the total count of rows in the table or group, <strong>including null values and duplicate rows</strong>.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">2.</span> <code>COUNT(expr)</code> &rarr; Returns the count of <strong>non-null</strong> values in the column.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">3.</span> <code>COUNT(DISTINCT expr)</code> &rarr; Returns the count of unique, <strong>distinct non-null</strong> values.</li>
               </ul>
               <div class="code-container">
-                <div class="code-header"><span>Counting Syntax Comparison</span></div>
-                <pre><code><span class="cm">-- Total employees assigned to department 50:</span>
-<span class="kw">SELECT</span> <span class="kw">COUNT</span>(*) <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department_id = 50;
-
-<span class="cm">-- Count of employees who actually earn a commission:</span>
-<span class="kw">SELECT</span> <span class="kw">COUNT</span>(commission_pct) <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department_id = 80;
-
-<span class="cm">-- Count of distinct active departments currently populated by employees:</span>
-<span class="kw">SELECT</span> <span class="kw">COUNT</span>(<span class="kw">DISTINCT</span> department_id) <span class="kw">FROM</span> employees;</code></pre>
+                <div class="code-header"><span>Counting Queries</span></div>
+                <pre><code><span class="kw">SELECT COUNT</span>(*) <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department_id = 50; <span class="cm">-- Total rows in dept 50</span>
+<span class="kw">SELECT COUNT</span>(commission_pct) <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department_id = 80; <span class="cm">-- Non-null count</span>
+<span class="kw">SELECT COUNT</span>(<span class="kw">DISTINCT</span> department_id) <span class="kw">FROM</span> employees; <span class="cm">-- Distinct department count</span></code></pre>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>2. Forcing Null Inclusion with <code>NVL</code> in Mathematical Averages</h3>
+              <h3>Forcing Null Inclusion with <code>NVL</code></h3>
               <p>
-                Because <code>AVG(commission_pct)</code> ignores null values, it divides the sum of commissions only by the count of employees who receive commissions (producing a high average).
-                If business requirements dictate calculating the average across <strong>all</strong> employees, you wrap the column in <code>NVL(commission_pct, 0)</code> to substitute zeros for nulls:
+                To force a group function to include null values in calculation (e.g. treating null commission as zero so that uncommissioned employees are counted in the average), substitute nulls using <code>NVL</code>:
               </p>
               <div class="code-container">
-                <div class="code-header"><span>NVL vs Non-NVL Average Comparison</span></div>
-                <pre><code><span class="kw">SELECT</span> 
-    <span class="kw">AVG</span>(commission_pct) <span class="kw">AS</span> avg_commission_earners_only,
-    <span class="kw">AVG</span>(<span class="kw">NVL</span>(commission_pct, 0)) <span class="kw">AS</span> avg_across_entire_workforce
-<span class="kw">FROM</span> employees;</code></pre>
+                <div class="code-header"><span>NVL Substitution in Averages</span></div>
+                <pre><code><span class="cm">-- Divides sum by count of non-null rows only:</span>
+<span class="kw">SELECT AVG</span>(commission_pct) <span class="kw">FROM</span> employees;
+
+<span class="cm">-- Converts NULLs to 0; divides sum by TOTAL employee count:</span>
+<span class="kw">SELECT AVG</span>(<span class="kw">NVL</span>(commission_pct, 0)) <span class="kw">FROM</span> employees;</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Topic 14: GROUP BY Partitioning -->
+          <!-- Topic 22: GROUP BY Rules -->
           <article id="grp-groupby" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #8b5cf6;">Topic 14</span>
-              <h2>Grouping Data: The GROUP BY Clause & Structural Rules</h2>
+              <span class="pill-badge">Topic 22</span>
+              <h2>Grouping Data: The <code>GROUP BY</code> Clause Rules</h2>
               <p class="module-summary">
-                Partition table rows into discrete logical subsets and aggregate each bucket independently.
+                Divide rows in a table into smaller groups. Master single-column grouping, multi-column sub-grouping, and mandatory SELECT list projection rules.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>1. The Golden Rules of the <code>GROUP BY</code> Clause</h3>
-              <div class="pro-tip" style="margin-bottom: 14px;">
-                <strong>Mandatory Rule:</strong> Any column or non-aggregate expression present in the <code>SELECT</code> projection list <strong>MUST</strong> appear in the <code>GROUP BY</code> clause. Failing to include it raises Oracle error: <code>ORA-00979: not a GROUP BY expression</code>.
+              <h3>Core <code>GROUP BY</code> Syntactical Laws</h3>
+              <div class="callout-box">
+                <strong>MANDATORY ORACLE CERTIFICATION RULE:</strong> Any column or expression in the <code>SELECT</code> list that is not an aggregate function <strong>MUST</strong> be included in the <code>GROUP BY</code> clause. Failing to do so triggers <code>ORA-00979: not a GROUP BY expression</code>.
               </div>
-              <ul class="clean-list" style="margin-bottom: 14px;">
-                <li>The column listed in <code>GROUP BY</code> does <em>not</em> strictly have to be selected in the <code>SELECT</code> clause (though doing so makes results interpretable).</li>
-                <li>Column aliases defined in the <code>SELECT</code> clause <strong>cannot</strong> be referenced in the <code>GROUP BY</code> clause.</li>
+              <ul class="erd-rel-list" style="margin: 12px 0;">
+                <li class="erd-rel-item"><span class="erd-rel-arrow">✔</span> The <code>GROUP BY</code> column does <strong>not</strong> have to be in the <code>SELECT</code> list.</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">❌</span> You cannot use a <strong>column alias</strong> in the <code>GROUP BY</code> clause (causes <code>ORA-00904</code>).</li>
+                <li class="erd-rel-item"><span class="erd-rel-arrow">❌</span> You cannot use group functions in a <code>WHERE</code> clause (causes <code>ORA-00934: group function is not allowed here</code>).</li>
               </ul>
               <div class="code-container">
-                <div class="code-header"><span>Single-Column Grouping</span></div>
-                <pre><code><span class="kw">SELECT</span> department_id, <span class="kw">AVG</span>(salary) <span class="kw">AS</span> dept_avg_sal
+                <div class="code-header"><span>Single and Multi-Column Grouping</span></div>
+                <pre><code><span class="cm">-- Single-column group:</span>
+<span class="kw">SELECT</span> department_id, <span class="kw">AVG</span>(salary)
 <span class="kw">FROM</span> employees
-<span class="kw">GROUP BY</span> department_id;</code></pre>
-              </div>
-            </div>
+<span class="kw">GROUP BY</span> department_id;
 
-            <div class="deep-dive-card">
-              <h3>2. Multi-Level Grouping Across Multiple Columns</h3>
-              <p>
-                To group by nested subdivisions (e.g. finding the average salary for each distinct job role inside each department), list multiple columns separated by commas in the <code>GROUP BY</code> clause:
-              </p>
-              <div class="code-container">
-                <div class="code-header"><span>Multi-Column Grouping Script</span></div>
-                <pre><code><span class="kw">SELECT</span> department_id, job_id, <span class="kw">AVG</span>(salary) <span class="kw">AS</span> avg_sal
+<span class="cm">-- Multi-column group: department and job:</span>
+<span class="kw">SELECT</span> department_id, job_id, <span class="kw">AVG</span>(salary)
 <span class="kw">FROM</span> employees
 <span class="kw">GROUP BY</span> department_id, job_id
 <span class="kw">ORDER BY</span> department_id;</code></pre>
@@ -811,81 +1655,40 @@
             </div>
           </article>
 
-          <!-- Topic 15: Restricting Groups with HAVING & Nesting Aggregates -->
+          <!-- Topic 23: HAVING Clause & Nesting -->
           <article id="grp-having-nesting" class="educational-module">
             <header class="module-header">
-              <span class="pill-badge" style="color: #8b5cf6;">Topic 15</span>
-              <h2>Restricting Groups (HAVING) & Nesting Group Functions</h2>
+              <span class="pill-badge">Topic 23</span>
+              <h2>Restricting Groups with <code>HAVING</code> &amp; Nesting Aggregates</h2>
               <p class="module-summary">
-                Filter aggregate calculations post-grouping with the <code>HAVING</code> clause, understand the operational order of <code>WHERE</code> vs <code>HAVING</code>, and nest group functions to calculate global statistical peaks.
+                Filter grouped records using the <code>HAVING</code> clause, understand the query lifecycle (WHERE vs. HAVING), and nest group functions to calculate metrics like <code>MAX(AVG(salary))</code>.
               </p>
             </header>
 
             <div class="deep-dive-card">
-              <h3>1. Filtering Groups with <code>HAVING</code> (vs <code>WHERE</code>)</h3>
+              <h3><code>WHERE</code> vs. <code>HAVING</code></h3>
               <p>
-                You <strong>cannot</strong> place group functions in a <code>WHERE</code> clause (e.g., <code>WHERE AVG(salary) > 5000</code> is illegal because <code>WHERE</code> filters individual rows <em>before</em> groups are formed).
-                To filter aggregated summary groups, Oracle provides the <code>HAVING</code> clause:
+                The <code>WHERE</code> clause filters individual rows <strong>before</strong> they are summarized into groups. The <code>HAVING</code> clause filters summarized groups <strong>after</strong> aggregation takes place.
               </p>
-              <div class="constraint-table-wrapper">
-                <table class="specs-table">
-                  <thead>
-                    <tr>
-                      <th>Clause</th>
-                      <th>Execution Phase</th>
-                      <th>Filtering Scope</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><code>WHERE</code></td>
-                      <td>Pre-Aggregation (Filters individual rows before grouping)</td>
-                      <td>Evaluates individual row attributes; cannot contain group functions.</td>
-                    </tr>
-                    <tr>
-                      <td><code>HAVING</code></td>
-                      <td>Post-Aggregation (Filters consolidated groups after grouping)</td>
-                      <td>Evaluates summary values calculated by aggregate functions.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
               <div class="code-container">
-                <div class="code-header"><span>HAVING Filter Demonstration</span></div>
-                <pre><code><span class="kw">SELECT</span> department_id, <span class="kw">MAX</span>(salary) <span class="kw">AS</span> max_sal
+                <div class="code-header"><span>Full Lifecycle Query</span></div>
+                <pre><code><span class="kw">SELECT</span> job_id, <span class="kw">SUM</span>(salary) <span class="kw">AS</span> PayRoll
 <span class="kw">FROM</span> employees
-<span class="kw">GROUP BY</span> department_id
-<span class="kw">HAVING</span> <span class="kw">MAX</span>(salary) > 10000;</code></pre>
+<span class="kw">WHERE</span> job_id <span class="kw">NOT LIKE</span> <span class="str">'%REP'</span>   <span class="cm">-- 1. Excludes individual non-rep rows</span>
+<span class="kw">GROUP BY</span> job_id                 <span class="cm">-- 2. Groups rows by job_id</span>
+<span class="kw">HAVING SUM</span>(salary) &gt; 13000      <span class="cm">-- 3. Restricts groups with total payroll &gt; 13,000</span>
+<span class="kw">ORDER BY SUM</span>(salary);           <span class="cm">-- 4. Sorts output by total payroll</span></code></pre>
               </div>
             </div>
 
             <div class="deep-dive-card">
-              <h3>2. Complete SQL Execution Flow: WHERE + GROUP BY + HAVING + ORDER BY</h3>
+              <h3>Nesting Group Functions: <code>MAX(AVG(salary))</code></h3>
               <p>
-                Observe how individual rows are filtered first, the remaining rows are partitioned, the groups are filtered, and finally the resulting summaries are sorted:
-              </p>
-              <div class="code-container">
-                <div class="code-header"><span>Integrated Multi-Clause Query</span></div>
-                <pre><code><span class="kw">SELECT</span> job_id, <span class="kw">SUM</span>(salary) <span class="kw">AS</span> payroll
-<span class="kw">FROM</span> employees
-<span class="kw">WHERE</span> job_id <span class="kw">NOT LIKE</span> <span class="ph">'%REP'</span>
-<span class="kw">GROUP BY</span> job_id
-<span class="kw">HAVING</span> <span class="kw">SUM</span>(salary) > 13000
-<span class="kw">ORDER BY</span> <span class="kw">SUM</span>(salary);</code></pre>
-              </div>
-            </div>
-
-            <div class="deep-dive-card">
-              <h3>3. Nesting Group Functions: <code>MAX(AVG(salary))</code></h3>
-              <p>
-                Oracle allows nesting group functions up to a maximum depth of <strong>two</strong> levels.
-                When group functions are nested, the <code>SELECT</code> clause can <strong>only</strong> contain the nested group function; individual grouping columns cannot be projected.
+                Group functions can be nested to a maximum depth of <strong>two</strong>. When group functions are nested, the <code>GROUP BY</code> clause is mandatory, but individual columns cannot be projected in the <code>SELECT</code> list:
               </p>
               <div class="code-container">
                 <div class="code-header"><span>Nested Aggregate Query</span></div>
-                <pre><code><span class="cm">-- Calculates the average salary for each department, then finds the highest average among them:</span>
-<span class="kw">SELECT</span> <span class="kw">MAX</span>(<span class="kw">AVG</span>(salary)) <span class="kw">AS</span> highest_dept_avg
+                <pre><code><span class="kw">SELECT MAX</span>(<span class="kw">AVG</span>(salary))
 <span class="kw">FROM</span> employees
 <span class="kw">GROUP BY</span> department_id;</code></pre>
               </div>
@@ -894,30 +1697,31 @@
         </div>
 
         <!-- ========================================== -->
-        <!-- INTERACTIVE PRACTICE ARENA & MOCK EXAM     -->
+        <!-- INTERACTIVE PRACTICE ARENA & EXAM TRACK    -->
         <!-- ========================================== -->
-        <section id="practice-section" class="interactive-lab-container">
-          <div class="lab-header">
-            <div class="lab-title-group">
-              <span class="lab-tag">Interactive Evaluation Engine</span>
-              <h2 id="lab-main-heading">Comprehensive Practice Arena & Practical Exam</h2>
-              <p id="lab-main-sub">
-                Every single concept across DDL, DML, Single-Row Functions, and Group (Aggregate) Functions has a dedicated question below, capped off with practical exam synthesis challenges (15% exam track) that combine multi-table maintenance, conditional queries, single-row transformations, and group aggregation.
-              </p>
-            </div>
-            
-            <div class="module-filter-bar">
-              <button class="filter-chip active" id="chip-mod1" onclick="filterLab('module1')">1. DDL (1–7)</button>
-              <button class="filter-chip" id="chip-mod2" onclick="filterLab('module2')">2. DML (8–16)</button>
-              <button class="filter-chip" id="chip-mod3" onclick="filterLab('module3')">3. Functions (17–31)</button>
-              <button class="filter-chip" id="chip-mod4" onclick="filterLab('module4')">4. Group Functions (32–41)</button>
-              <button class="filter-chip exam-chip" id="chip-exam" onclick="filterLab('exam')">🎓 Practical Exam Mix (42–48)</button>
-              <button class="filter-chip" id="chip-all" onclick="filterLab('all')">All Challenges (48)</button>
-            </div>
+        <section id="practice-section" class="practice-arena">
+          <div class="arena-header">
+            <div class="arena-badge">Interactive Practice &amp; Certification Engine</div>
+            <h2>Interactive Skill Arena &amp; Comprehensive Exam</h2>
+            <p class="arena-desc">
+              Validate your knowledge with 50 structured SQL challenges. Practice individual concept tasks across all 5 modules, and tackle the 15% Comprehensive Practical Exam synthesis challenges.
+            </p>
           </div>
 
-          <div id="tasks-list" class="tasks-deck">
-            <!-- Dynamically injected tasks from app.js -->
+          <!-- Filter Chips -->
+          <div class="filter-chips-row">
+            <button class="chip-btn active" id="chip-all" onclick="filterLab('all')">All Challenges (50)</button>
+            <button class="chip-btn" id="chip-mod1" onclick="filterLab('module1')">1. DDL &amp; ERD Schema (8)</button>
+            <button class="chip-btn" id="chip-mod2" onclick="filterLab('module2')">2. Data Retrieval (6)</button>
+            <button class="chip-btn" id="chip-mod3" onclick="filterLab('module3')">3. Restricting &amp; Sorting (7)</button>
+            <button class="chip-btn" id="chip-mod4" onclick="filterLab('module4')">4. Single-Row Functions (11)</button>
+            <button class="chip-btn" id="chip-mod5" onclick="filterLab('module5')">5. Aggregates &amp; Grouping (10)</button>
+            <button class="chip-btn" id="chip-exam" onclick="filterLab('exam')" style="border-color:#eab308; color:#eab308;">⭐ Practical Exam Mix (8)</button>
+          </div>
+
+          <!-- Dynamic Tasks Container -->
+          <div id="tasks-container" class="tasks-grid">
+            <!-- Dynamically populated by app.js -->
           </div>
         </section>
       </main>
